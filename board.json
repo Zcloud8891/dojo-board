@@ -1,1145 +1,2799 @@
 [
   {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Lab University",
+    "what": "Interactive dog-training course for a Labrador owner: 9 modules (Body language, Yes! marker, Say it once / Place, Hand signals, Bed shaping, Energy, Nose work, Kids & dog safety, Holiday safety), mini-games in each, an 8-question final exam and a printable certificate with Honors. Dec 24: expert dog-trainer review and UI review pass done; Android scroll fix.",
+    "status": "Live (private Page) · trainer + UI review done Dec 24",
+    "tone": "live",
+    "updated": "2026-12-24",
+    "links": [],
+    "type": "Media",
+    "stage": "Built",
+    "line": "Interactive Labrador training course with mini-games, a final exam and a printable certificate.",
+    "next": "Share when ready (Jeremy's call).",
+    "who": "A Labrador owner (private gift course)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Deep Exhibit",
+    "what": "Interactive octopus course: realistic octopus cutouts, an escape-the-jar game, a three-hearts section with sound, and a Signs in the Sea section.",
+    "status": "Live (private Page)",
+    "tone": "live",
+    "updated": "2026-12-24",
+    "links": [],
+    "type": "Media",
+    "stage": "Built",
+    "line": "Interactive octopus course with realistic cutouts, an escape-jar game and a three-hearts section with sound.",
+    "next": "Review, then share (Jeremy's call).",
+    "who": "Private course (not shared yet)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
     "name": "A New Toy",
-    "type": "Game",
-    "lane": "Built",
+    "what": "Playable game built from Jeremy's remix video \"A New Toy\": you're the bored little green alien in the saucer and the planet is your toy. Real 2.5D pixel physics (height, gravity, energy-loss bounces, stacking, toppling, chain reactions, splashes): tractor-beam anything by weight (cars, buses with dangling riders, containers, train cars), throw with momentum, tentacle poke to flick, keepy-uppy, squish and POP buildings, derail trains. 4 districts (Fountain Plaza tutorial, Teacup Harbor, Downtown Ding-Dong, Choo-Choo Junction) with 3 goals each, Fun meter, combos, stars, 3 beam upgrades, 6 saucer skins, then a space finale: spin, dribble and punt the whole planet, Dojo Studios end card. Music: Jeremy's Suno track The Witness Frame. Free on the Dojo Arcade (phone portrait/landscape + desktop, touch/mouse/keyboard/gamepad). Not submitted to any store.",
     "status": "Live on Dojo Arcade · App Store not submitted",
+    "tone": "live",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/a-new-toy/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
     "line": "Alien-saucer physics toy: beam, fling and squish a pixel city, then punt the whole planet.",
     "next": "Jeremy plays it; if it clears the cream-of-the-crop bar, prep a paid App Store build (not submitted).",
-    "updated": "2026-12-24"
+    "who": "Casual and arcade players, all ages",
+    "money": "No revenue"
   },
   {
-    "name": "Applyline Flyer Drop",
-    "type": "Service",
-    "lane": "Built",
-    "status": "Built in app · mail simulated, needs PostGrid",
-    "line": "Get your Applyline flyers: print, mailed kit, or Lane County drop-off.",
-    "next": "PostGrid account + key and Jeremy's OK on mail spend.",
-    "updated": "2026-12-21"
-  },
-  {
+    "lane": "built",
+    "kind": "biz",
     "name": "Battle Map",
-    "type": "App",
-    "lane": "Built",
+    "what": "Jeremy's digital HQ dashboard (this page): character sheets, ventures directory, Project Board, campaign plan, release tracker, competitions, scoreboard and the archived December map; installs on the phone. Dec 24: character-select lobby restyle (deep-space grid + stars, translucent cyan panels with corner brackets, Slot Select where every venture is a character slot with class, level and a stat bar that opens a character info panel, opt-in synthesized menu sounds) plus an always-visible Enter Battle World portal and header link.",
     "status": "Live · character-select restyle · Battle World portal on every screen",
+    "tone": "live",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Open",
+        "https://dojo-invoices.dojostudios.workers.dev/battle-map/"
+      ],
+      [
+        "Battle World",
+        "https://battle-world.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
     "line": "Jeremy's dashboard for every venture, styled like a game lobby; one tap to Battle World.",
     "next": "Keeps updating as projects move. Jeremy: add it to the S26 Ultra home screen.",
-    "updated": "2026-12-24"
+    "who": "Jeremy (internal HQ)",
+    "money": "No revenue"
   },
   {
+    "lane": "built",
+    "kind": "biz",
     "name": "Battle World",
-    "type": "App",
-    "lane": "Built",
+    "what": "A high-fidelity shadow twin of the real world: real terrain and imagery of the Home Valley and the West, real sun and live weather for Veneta, projects standing in their real cities (city level) and the rest in a floating Shadow District. Real ↔ Shadow slider. Reads this board live. Dec 23: Battle World and the Battle Map both install as phone apps (Add to phone button: Android install prompt, iPhone Share → Add to Home Screen); every tower, venture card, board card and release row has a big Open live button (or \"No live link yet\"), MMO rarity frames, gear XP bars and gear slots = the real next upgrades per venture. Dec 24 v2.2: chip dropdown lists, tappable markers and route lines.",
     "status": "v2.2 live · chip dropdown lists, tappable markers and route lines · installs on phone",
+    "tone": "live",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Enter",
+        "https://battle-world.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
     "line": "3D shadow-twin world of every Project Board item (v2, real terrain); installs on the phone.",
     "next": "Updates itself from this board. Jeremy: add both apps to the S26 Ultra home screen.",
-    "updated": "2026-12-24"
+    "who": "Jeremy (internal HQ)",
+    "money": "No revenue"
   },
   {
-    "name": "Bella Front Desk (challenge entry)",
-    "type": "Service",
-    "lane": "Built",
-    "status": "Live demo · not submitted",
-    "line": "Agentic-web demo: four browser agents run a fictional HVAC shop's site.",
-    "next": "Jeremy records a <2 min video, OKs license + public repo; submit before Jan 11, 8 AM PT.",
-    "updated": "2026-12-20"
-  },
-  {
-    "name": "Bella Front Desk (high-ticket offer)",
-    "type": "Service",
-    "lane": "Built",
-    "status": "Premium offer page live · 1 pitch out",
-    "line": "High-ticket AI front desk implementation; buyer page live, starts with a free Missed-Call Audit.",
-    "next": "LongStreet follow-ups auto-send Mon Dec 28 and Wed Dec 30 (skipped if they reply). Jeremy: approve pricing/guarantee, Email 1 per segment, and an ElevenLabs top-up; first wave planned Tue Jan 19, 2027.",
-    "updated": "2026-12-24"
-  },
-  {
-    "name": "Bella intake line (Your AI Guy)",
-    "type": "Service",
-    "lane": "Built",
-    "status": "Live · on the site again",
-    "line": "Bella answers Jeremy's own business line, pitches every product and hands him every lead.",
-    "next": "Call her and ask about Dojo Punch as a barber, then ask her to answer as your shop. Tell Hark anything she gets wrong.",
-    "updated": "2026-12-24"
-  },
-  {
-    "name": "Bella monthly call report",
-    "type": "Service",
-    "lane": "Built",
-    "status": "Built · not sent to clients",
-    "line": "One-page monthly PDF of each client's calls and leads.",
-    "next": "Jeremy's OK to send to clients.",
-    "updated": "2026-12-03"
-  },
-  {
-    "name": "Bella phone answering",
-    "type": "Service",
-    "lane": "Built",
-    "status": "Live · 2 clients",
-    "line": "Bella, the AI receptionist: $129/mo, first week free.",
-    "next": "Texting needs Jeremy's Twilio ID check, then 10DLC registration (~$20 + ~$1.50-2/mo, his yes).",
-    "updated": "2026-12-24"
-  },
-  {
-    "name": "BIG Festival 2027 entries",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Submitted, all 4 Sent",
-    "line": "Four Dojo games entered in gamescom latam BIG Festival 2027.",
-    "next": "Wait for judging; festival is Apr 22–25, 2027 in São Paulo.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Boomworks: The Speaker Engineering Lab",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Listed on the Dojo Arcade (Dec 23) · v2 live",
-    "line": "3D speaker engineering lab: take apart, rebuild, measure, invent.",
-    "next": "Device check of v2 on the S26 Ultra; paid App Store version next.",
-    "updated": "2026-12-23"
-  },
-  {
-    "name": "Bot Guilds Portrait Pack",
-    "type": "Media",
-    "lane": "Built",
-    "status": "Live at $1 on itch.io Dec 24; waiting on Jeremy's itch payment provider before it can sell",
-    "line": "Pack of 16 animated Bot Guilds portrait GIFs on itch.io.",
-    "next": "Jeremy sets up the itch payment provider.",
-    "updated": "2026-12-24"
-  },
-  {
-    "name": "Caromancer: Bounce & Loot",
-    "type": "Game",
-    "lane": "Built",
-    "status": "1.0 (2) live on Arcade · iOS build 2 for App Review (waits on Paid Apps Agreement) · Play internal + Alpha",
-    "line": "Bouncing hero-orb loot battler: Powers, sets, two-phase Guardians.",
-    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business), then we submit build 2 to App Review.",
-    "updated": "2026-12-23"
-  },
-  {
-    "name": "Clackstorm: Keyboard Panic",
-    "type": "Game",
-    "lane": "Built",
-    "status": "In App Review",
-    "line": "Keycap arcade game: tap the glowing keys before they burn out.",
-    "next": "Apple review; BIG Festival judging.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Cloudbelt: Weather Puzzle",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Resubmitted to App Review",
-    "line": "Conveyor colour puzzle where your real sky is the level.",
-    "next": "Apple review (auto-release); Jeremy adds bank + tax in Play payments.",
-    "updated": "2026-12-21"
-  },
-  {
+    "lane": "built",
+    "kind": "game",
     "name": "Cloudspire: The Ember Glaive",
-    "type": "Game",
-    "lane": "Built",
+    "what": "Complete 3-chapter sky-city RPG with timed-hit combos: Chapter 1 The Beginning (boss the Orrery Warden), Chapter 2 The Middle (boss the Gloam Knight, living-star twist), Chapter 3 The End (final boss Aurel, the Eclipse Lamplord, ending + credits). 27 battles, 21 enemy types, a voiced cut-scene after every boss, ~430 voiced lines from 18 original AI voices, a Guide that coaches new players out loud, chapter select. Store app (Dec 24): Capacitor iOS + Android (repo ApexMachina/cloudspire-app), touch / keyboard / controller, portrait + landscape, offline, no ads, no IAP, Data Not Collected, $3.99 one purchase, AI assets declared. iOS ASC app 6851861961 (com.dojostudios.cloudspire); Android com.dojostudios.cloudspire.",
     "status": "Store builds ready · iOS listing ready, waits on Apple Paid Apps Agreement · Play AAB staged, waits on org switch",
+    "tone": "wait",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Play web",
+        "https://dojo-games.dojostudios.workers.dev/games/cloudspire/"
+      ],
+      [
+        "Store page",
+        "https://cloudspire.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
     "line": "Complete, fully voiced 3-chapter sky-city RPG with timed combos; paid store version built.",
     "next": "Jeremy: sign Apple's Paid Apps Agreement (App Store Connect > Business) so we submit to App Review; send ID + LLC docs to finish the Play org switch, then we create the Play app and upload the AAB.",
-    "updated": "2026-12-24"
+    "who": "Retro-RPG fans, new and young players",
+    "money": "No revenue"
   },
   {
-    "name": "Coinhearth Tavern",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Live on web",
-    "line": "Kids' money tavern tycoon: coins, bills and change.",
-    "next": "Store submission if Jeremy wants it.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Collectible cards & Weekly Drops",
-    "type": "Business",
-    "lane": "Built",
-    "status": "Live · Square tip links",
-    "line": "$4.20 Synthetic Era collectible cards, one drop each Friday, scored with Jeremy's songs.",
-    "next": "Jeremy picks the next drop.",
-    "updated": "2026-12-18"
-  },
-  {
-    "name": "Collectible invoices",
-    "type": "Service",
-    "lane": "Built",
-    "status": "Folded into Websites",
-    "line": "Keepsake-style invoices with a Pay button.",
-    "next": "Now one line in the website offer.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Cowlguard: Idle Warband",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Arcade live · iOS 1.0 (2) in App Review · Play Closed Alpha in review",
-    "line": "3D idle ARPG: a hooded hero and its creature companions delve drowned ruins, picking boons room by room.",
-    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business) so the approved app can go on sale. Play: Closed Alpha review, then 12 testers x 14 days.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Dojo Arcade",
-    "type": "Game",
-    "lane": "Built",
-    "status": "66 games · Boomworks + Native or Invader listed Dec 23",
-    "line": "The Dojo Studios web arcade: 66 games on one hub.",
-    "next": "Keep adding finished games.",
-    "updated": "2026-12-23"
-  },
-  {
-    "name": "Dojo Markets (trading crew)",
-    "type": "Trading",
-    "lane": "Built",
-    "status": "Crew active: Macro, Micro, Trader, Prediction, Long Game, Red Team; Dec 24 checks ran (Prediction 2:44 PM PT: 3 live open positions, no orders)",
-    "line": "Trading crew covering macro, sectors, Kalshi perps and event contracts, long-term holds, and red-team review.",
-    "next": "Daily sweeps and checks continue.",
-    "updated": "2026-12-24"
-  },
-  {
-    "name": "Dojo Radio",
-    "type": "Media",
-    "lane": "Built",
-    "status": "status unverified (last log Nov 22: streamed on Twitch via Upstream, daily 8 PM PT schedule)",
-    "line": "Twitch radio stream of Dojo Studios music and Synthetic Era shows, run through Upstream.",
-    "next": "Confirm whether the daily schedule is still running.",
-    "updated": "2026-11-22"
-  },
-  {
-    "name": "Dojo Studios LLC",
-    "type": "Business",
-    "lane": "Built",
-    "status": "LLC active since Dec 17",
-    "line": "The parent company behind every venture here.",
-    "next": "D-U-N-S number pending (unlocks the organization Google Play account).",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Dojo Studios merch",
-    "type": "Business",
-    "lane": "Built",
-    "status": "Live on TeePublic: split-mask-truth tee, hoodie and sticker + Real or Fake tee published Dec 23; screenshot-batch v3 concepts await Jeremy's review; new store header drafted, not applied",
-    "line": "TeePublic store (teepublic.com/user/dojostudios): Synthetic Era patch tees, hoodie and sticker.",
-    "next": "Jeremy reviews screenshot-batch v3 and the new store header (banner/avatar/bio); nothing published from v3.",
-    "updated": "2026-12-24"
-  },
-  {
-    "name": "Driftforge",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Live on the Dojo Games hub (New)",
-    "line": "Sky-island kart racer with a story mode and Family Mode.",
-    "next": "BIG Festival judging.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Everwander: Rivet's Journey",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Live web game (not on stores)",
-    "line": "Explore game: walk Rivet through 18 painted lands.",
-    "next": "No next step set.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Fang & Foxglove",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Live on the arcade",
-    "line": "Kids' game: poison vs venom in plants and animals.",
-    "next": "Real-device check; hub listing OK.",
-    "updated": "2026-12-20"
-  },
-  {
-    "name": "Fernpage: Homeschool Planner",
-    "type": "App",
-    "lane": "Built",
-    "status": "In App Review",
-    "line": "Homeschool day planner and records.",
-    "next": "Apple review; Play closed test.",
-    "updated": "2026-12-15"
-  },
-  {
-    "name": "Fudebana: Learn Japanese",
-    "type": "App",
-    "lane": "Built",
-    "status": "Built · iOS 1.0 (2) in App Review (submitted Dec 22 9:31 PM PT, auto-release) · Play: 1.0 (2) live on Internal, Closed Alpha in Google review",
-    "line": "Learn hiragana and katakana as a cozy RPG: trace, battle and study with a friend.",
-    "next": "Watch App Review + Play review; recruit 12 Play testers for 14 days before production; native-speaker listen on kana び ちょ れ り",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Fuel Bars",
-    "type": "App",
-    "lane": "Built",
-    "status": "1.2 Waiting for App Review (auto-release) · Play 1.2 internal live, closed test in review",
-    "line": "Free kids' food-groups app where Sparky the dragon grows up as kids explore food.",
-    "next": "Apple review of 1.2, then custom product pages publish on their own; Play production after 12 testers x 14 days.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Genesis card (GENESIS No. 002)",
-    "type": "Media",
-    "lane": "Built",
-    "status": "Live on GitHub Pages (zcloud8891.github.io/genesis-card); iPhone/Galaxy layout parity commit Dec 24 4:00 PM PT",
-    "line": "Interactive Two Cent Philosophy collectible card: drag to turn, tap to flip, hidden eggs; not a crypto asset.",
-    "next": "Finish the parity check against the reference on iPhone and Galaxy in X.",
-    "updated": "2026-12-24"
-  },
-  {
-    "name": "Glimmerpane: Block Puzzle",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Resubmitted to App Review",
-    "line": "Stained-glass block puzzle.",
-    "next": "Apple review (auto-release); one $2.99 Supporter purchase.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Google Business Profiles",
-    "type": "Client work",
-    "lane": "Built",
-    "status": "Awaiting owners' verification",
-    "line": "Google Business Profiles set up for two clients.",
-    "next": "Owners accept the invites and verify.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Guildhall: Family Money",
-    "type": "App",
-    "lane": "Built",
-    "status": "In App Review",
-    "line": "Kids' money app: chores, wages and small enterprises.",
-    "next": "Apple review (manual launch day); Play closed test.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Gyrewright: Clockwork Duels",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Arcade live · iOS store-ready (waits on Apple Paid Apps Agreement) · Play testing tracks in Google review",
-    "line": "Clockwork spinning-top duels: build a gyro from parts, wind the ripcord, knock rivals out of tilting, breaking dishes.",
-    "next": "Jeremy: sign Apple Paid Apps Agreement (App Store Connect > Business) + set EU trader status, then Hark submits iOS 1.0 (3) to App Review. Play: Google reviewing Internal + Closed Alpha; Production needs 12 testers x 14 days.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Hither: Trip Planner",
-    "type": "App",
-    "lane": "Built",
-    "status": "In App Review",
-    "line": "Trip planner with a free Hajj/Ramadan guide.",
-    "next": "Apple review (free 1.0); Play closed test.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Hoodfall: Hero Pinball",
-    "type": "Game",
-    "lane": "Built",
-    "status": "1.0 (4) upgrade shipped: Arcade live · App Store waits on Paid Apps Agreement · Play internal live, Alpha in review",
-    "line": "Fantasy pinball battler: flip hooded heroes into monster formations and break five bosses.",
-    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business), then we submit to App Review.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Humbird: Learn to Read",
-    "type": "App",
-    "lane": "Built",
-    "status": "In App Review",
-    "line": "Phonics tutor app, 86 lessons.",
-    "next": "Apple review; Jeremy sets the one-time unlock price.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "HVAC client finder",
-    "type": "Service",
-    "lane": "Built",
-    "status": "Running",
-    "line": "Tailored cold emails that sell Bella to Oregon HVAC shops.",
-    "next": "Day-3 and day-7 follow-ups go out Dec 23–28.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Kesslerfall: Core Brawl",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Built · store review pending",
-    "line": "3v3 arena brawler: knock a falling satellite core into the rival tower while the sky shifts mid-match.",
-    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business), then we submit to App Review. Play: Alpha closed test goes to Google review; production needs 12 testers x 14 days.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Kettlemoor: A Town of Seasons",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Arcade live · iOS 1.0 (7) attached + listing ready, App Review waits on Paid Apps Agreement · Play 1.0 (7) internal live, Alpha in review",
-    "line": "Cozy four-season town RPG: help the neighbours and win back the seasons in timed-hit battles.",
-    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business), then we submit to App Review. Play: Alpha closed test in Google review; production needs 12 testers x 14 days.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Keyhold: Account Map",
-    "type": "App",
-    "lane": "Built",
-    "status": "Built · Web PWA live (free) · iOS record + bundle created, first TestFlight build running · Play app created on Dojo Studios Games (package com.dojostudios.keyhold) · $3.99 upfront staged; sale waits on Apple's Paid Apps Agreement",
-    "line": "The map of every account and key your AI agents made: which login, where the secret lives, what's at risk. Never the secrets themselves.",
-    "next": "Jeremy: confirm the name (Keyhold or another), sign Apple's Paid Apps Agreement.",
-    "updated": "2026-12-24"
-  },
-  {
-    "name": "Kids' Atlas (Everwander)",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Page live (private)",
-    "line": "Calm tap-to-explore universe of painted maps.",
-    "next": "No next step set (private page).",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Kill Clock: Nurse Mastery",
-    "type": "App",
-    "lane": "Built",
-    "status": "TestFlight · held for Apple agreement",
-    "line": "Duolingo-style nursing quiz app.",
-    "next": "Jeremy signs Apple's Paid Apps Agreement, then submit.",
-    "updated": "2026-12-16"
-  },
-  {
-    "name": "Lanternvow: Hooded Champions",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Shipped web + Arcade; iOS 1.0 (3) attached, listing + Data Not Collected done, $2.99 set, App Review waits on Jeremy signing Apple's Paid Apps Agreement; Play $2.99 app 4975426939627022720 on Internal + Closed Alpha, 14 changes in Google review",
-    "line": "3D action roguelike: pick a hooded champion, aim skillshots, step through telegraphs and duel up the drowned spire.",
-    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business), then we submit to App Review; Play production after 12 testers x 14 days.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Larkpost: Send a Postcard",
-    "type": "App",
-    "lane": "Built",
-    "status": "In App Review (iOS 1.0 build 2) · Play closed test · Custom stamps built Dec 22 (web 1.0.1 live; native 1.0.1 after approval) · B2B cold campaign \"founding businesses\": 5 first emails sent Dec 22 via Resend (Batch A: Autumn Wells/Triple Oaks Realty, Flowers & Thyme, Heather Mills Photography, Larissa Mayfield/Real Broker, LaVelle Vineyards), 0 replies; follow-ups day-3 Mon Dec 28 + day-7 Wed Dec 30, 9 AM PT. Batch B: 37 leads scheduled in Smartlead 4900703 (Active, starts Thu Jan 14, Mon–Fri 8–4 PT, 15 new/day). All 42 sample cards now carry each business's own stamp.",
-    "line": "Photo postcards with original stamps, sent as a link; custom stamps for businesses.",
-    "next": "Apple review; Play closed test; Batch A follow-ups Dec 28/30; Smartlead Batch B from Jan 14; native 1.0.1 (custom stamps) after approval.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Legendary: Your Life Stats",
-    "type": "App",
-    "lane": "Built",
-    "status": "TestFlight · held for Apple agreement",
-    "line": "JRPG stat sheet of where you rank in the world.",
-    "next": "Jeremy signs Apple's Paid Apps Agreement, then submit.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Lumina: Learning Journal",
-    "type": "App",
-    "lane": "Built",
-    "status": "In App Review",
-    "line": "Reggio-style learning journal for parents.",
-    "next": "Apple review; Play closed test.",
-    "updated": "2026-12-19"
-  },
-  {
-    "name": "Missed Call Audit",
-    "type": "Service",
-    "lane": "Built",
-    "status": "Kit built",
-    "line": "Free 3-call check of a shop's phone, as a one-page report.",
-    "next": "Use as a door-opener for Bella.",
-    "updated": "2026-11-17"
-  },
-  {
-    "name": "Mixling Arena",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Live on the Dojo Arcade · v4 (63 Mixlings, five-point wheel) Dec 23",
-    "line": "Kids' element-mixing card battler: 63 combos on a five-point wheel, titans and ascended.",
-    "next": "Real-phone playtest; paid App Store version next (arcade + store rule).",
-    "updated": "2026-12-23"
-  },
-  {
-    "name": "Monday Report",
-    "type": "Business",
-    "lane": "Built",
-    "status": "Preview built · payments not live",
-    "line": "Free “does AI name you?” snapshot, then a $49/mo weekly email.",
-    "next": "Jeremy: domain path, Gemini billing, Worker secrets; then turn on Square payments.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Montessori Classroom",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Live (unlisted)",
-    "line": "Guided pixel-art Montessori classroom tour, all four planes.",
-    "next": "No next step set.",
-    "updated": "2026-12-20"
-  },
-  {
-    "name": "Montessori Map: Costs & Aid",
-    "type": "App",
-    "lane": "Built",
-    "status": "In App Review",
-    "line": "Montessori costs and aid, state by state.",
-    "next": "Apple review (auto-release).",
-    "updated": "2026-12-15"
-  },
-  {
-    "name": "Native or Invader",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Listed on the Dojo Arcade (Dec 23)",
-    "line": "Kids' scanner game: is this plant or animal native or an invader?",
-    "next": "Paid App Store version next.",
-    "updated": "2026-12-23"
-  },
-  {
-    "name": "Nobody Dies in Estival (Synthetic Era remix novel)",
-    "type": "Media",
-    "lane": "Built",
-    "status": "Release packet ready Dec 19 (KDP EPUB + interior + wrap, Gumroad files); nothing uploaded",
-    "line": "Synthetic Era remix novel, 75,542 story words.",
-    "next": "Jeremy uploads to KDP/Gumroad when he chooses.",
-    "updated": "2026-12-19"
-  },
-  {
-    "name": "Pinboard Post (flyer business)",
-    "type": "Business",
-    "lane": "Built",
-    "status": "Campaign live · 5 cold emails sent Dec 22 (Resend, follow-ups Dec 26/29) · 35 more staged in Smartlead 4904202 for Jan 26 · /promo commercial live · Square links for $59/$79",
-    "line": "Hiring, event and sale posters made in two minutes, then printed, mailed, or posted around Lane County.",
-    "next": "Watch replies (\"flyer\" = $59 lead). Social posts drafted, waiting on Jeremy. Still needed: name/domain, PostGrid for mailed kits (coming soon).",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Pip's Peek! (YouTube)",
-    "type": "Media",
-    "lane": "Built",
-    "status": "Public on @PipsPeekKids",
-    "line": "Preschool explainer videos on YouTube (96 episodes made).",
-    "next": "Big Peek #11 “Who Is Santa, Really?” waits on Jeremy's OK to post.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Pip's Pencil",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Live on the arcade",
-    "line": "S Pen physics-drawing puzzle.",
-    "next": "No next step set.",
-    "updated": "2026-12-10"
-  },
-  {
-    "name": "Prismwick: Light Sort Puzzle",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Resubmitted to App Review",
-    "line": "Light-sort puzzle, 160 levels.",
-    "next": "Apple review (auto-release); one $2.99 Supporter purchase.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Prospect lists (Oregon shops)",
-    "type": "Outreach",
-    "lane": "Built",
-    "status": "Built: Oregon HVAC/plumbing/electrical prospect CSVs for Dec 7, 9 and 16 with email drafts; Jeremy picks and sends himself",
-    "line": "Owner-run Oregon trade-shop prospect lists with one email draft each, public listings only.",
-    "next": "Jeremy picks shops and sends; prospects are email only.",
-    "updated": "2026-12-16"
-  },
-  {
-    "name": "Qalam",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Live unlisted",
-    "line": "S Pen game that teaches beginners to write Arabic letters.",
-    "next": "No next step set.",
-    "updated": "2026-12-14"
-  },
-  {
-    "name": "Real or Fake? Classroom",
-    "type": "Business",
-    "lane": "Built",
-    "status": "Launched (web), outreach scheduled Jan 14",
-    "line": "Daily real-vs-AI image game + lessons + teacher dashboard for schools.",
-    "next": "Cold emails start Thu Jan 14 (160 leads, 30/day, day-3/day-7 follow-ups automatic). Answer replies the same day; sign up Founding Teacher pilots. Front 2 of the January campaign.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Rivet Explains",
-    "type": "Media",
-    "lane": "Built",
-    "status": "#1–#7 built; #4–#7 not uploaded",
-    "line": "Calm kids' mini-doc series hosted by Rivet the robot.",
-    "next": "Jeremy's OK to upload episodes 4 (Tooth Fairy), 5 (Ramadan), 6 (Universe Just Right) and 7 (Life Changes Over Time).",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Rivet's Number Road",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Live v2 (forgiving + clearer)",
-    "line": "S Pen counting game: write or trace the next number, Rivet reads it and it rolls onto the road.",
-    "next": "Device check of v2 on the S26 Ultra.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Sacred Iris Birth (client)",
-    "type": "Client work",
-    "lane": "Built",
-    "status": "Live client",
-    "line": "Website, Bella line, Google Business Profile and keepsake-card demo for a doula practice.",
-    "next": "Owner verifies the Google profile.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Shy & Co (client)",
-    "type": "Client work",
-    "lane": "Built",
-    "status": "Live client",
-    "line": "Website, Bella line, Google Business Profile and keepsake-card demo for a doula + child-care agency.",
-    "next": "Owner verifies the Google profile; keepsake cards start in January.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Snapwick: Fizz and the Lantern Worlds",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Built · live (unlisted)",
-    "line": "Photo-safari game: snap critters across 12 portal worlds.",
-    "next": "Try it on the S26 Ultra; Jeremy OKs the title.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Spellhome: Synthetic Era Phone Theme",
-    "type": "App",
-    "lane": "Built",
-    "status": "Live · v1.1 readability pass · no sales yet",
-    "line": "A Synthetic Era pixel-art home screen you install from the web; every tap is a spell.",
-    "next": "Promote it (needs Jeremy's OK to post); optional Gumroad listing for the Spell Kit.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Stuckaway",
-    "type": "App",
-    "lane": "Built",
-    "status": "Built · Web PWA live (free) · private repo · print checkout waits on Printful account (free) + Square link · stores held until print checkout is live",
-    "line": "Turn trip photos into fridge magnets you can flick around; tap one and the trip opens. Order real ones printed.",
-    "next": "Jeremy: OK a free Printful account (we pay Printful per order from the customer's payment) so checkout can go live; then native build + App Store / Play",
-    "updated": "2026-12-24"
-  },
-  {
-    "name": "Supper Spelunkers",
-    "type": "Game",
-    "lane": "Built",
-    "status": "Live on the Dojo Arcade · 5 cuisine worlds + precision controls (live Dec 19)",
-    "line": "Kids' dungeon-cooking game: five cuisine worlds that build flavor sense.",
-    "next": "Paid App Store version next.",
-    "updated": "2026-12-23"
-  },
-  {
-    "name": "Synthetic Era: City of Masks",
-    "type": "Game",
-    "lane": "Built",
-    "status": "In App Review",
-    "line": "Synthemancy RPG.",
-    "next": "Apple review; Play closed test.",
-    "updated": "2026-12-16"
-  },
-  {
-    "name": "Synthetic Era: Humstrike",
-    "type": "Game",
-    "lane": "Built",
-    "status": "In App Review (build 5 with Jester + Kids) · Play closed test live",
-    "line": "AR spell duels for 2–4 phones, now with the Jester and Kids mode.",
-    "next": "Apple review of 1.0 build 5 (auto-release on approval); Play production after 12 testers × 14 days.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "TextHired (Applyline)",
-    "type": "Business",
-    "lane": "Built",
-    "status": "Live · Square payments on · texting not live yet",
-    "line": "Text-to-apply hiring: QR sign, ranked fair shortlist, EN + ES.",
-    "next": "Emails to 80 shops start Jan 12 (video-first); Jeremy: Twilio + EIN for texting",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "The Bot Cathedral",
-    "type": "App",
-    "lane": "Built",
-    "status": "Live on GitHub Pages (unlisted link) · added 2026-12-21",
-    "line": "Living 3D map of every bot in the house.",
-    "next": "No next step set.",
-    "updated": "2026-12-21"
-  },
-  {
+    "lane": "built",
+    "kind": "biz",
     "name": "The Ember Glaive (novel)",
-    "type": "Media",
-    "lane": "Built",
+    "what": "The Ember Glaive: A Cloudspire Novel · Tales of the Synthetic Era. Middle-grade fantasy (ages 10-14), ~49.8k words, 28 chapters + epilogue, close third on Kaia; companion to the Cloudspire game (same three parts, bosses and twists) with book-only characters. Byline Jeremy Alvarado, publisher Dojo Studios. Illustrated 6x9 print interior, EPUB, covers.",
     "status": "Book complete · KDP files ready · prices + KDP Select approved Dec 24 · Publish clicks need Jeremy's yes",
+    "tone": "wait",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Game",
+        "https://dojo-games.dojostudios.workers.dev/games/cloudspire/"
+      ]
+    ],
+    "type": "Media",
+    "stage": "Built",
     "line": "Companion middle-grade novel to the Cloudspire game, ready for Amazon KDP.",
     "next": "Fill the KDP drafts (ebook + paperback), then Jeremy approves the two Publish clicks; KDP review takes up to 72 hours per format.",
-    "updated": "2026-12-24"
+    "who": "Middle-grade readers (10-14) and Cloudspire players",
+    "money": "No revenue"
   },
   {
-    "name": "The Synthetic Era audiobook",
-    "type": "Media",
-    "lane": "Built",
-    "status": "Live · Gumroad $9.99",
-    "line": "The Synthetic Era as a 2 h 11 min audiobook in Jeremy's cloned voice, on Gumroad for $9.99.",
-    "next": "Jeremy is putting it on Spotify for Authors himself.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "The Synthetic Era books",
-    "type": "Media",
-    "lane": "Built",
-    "status": "On sale · Gumroad",
-    "line": "The Synthetic Era (media literacy) and The River Where He Stood, on Gumroad.",
-    "next": "School campaign scheduled in Smartlead (first send Jan 18, 2027; see Books for schools email campaign).",
-    "updated": "2026-12-08"
-  },
-  {
-    "name": "Tollkeep: Renewal Calendar",
+    "lane": "built",
+    "kind": "biz",
+    "name": "Stuckaway",
+    "what": "Trip photos into fridge magnets. Pick photos and it reads date + GPS on the phone, groups them into trips and names the place (on-device gazetteer + national parks, nothing uploaded). Magnet studio with 7 styles (die-cut vinyl, Greetings-from postcard, enamel pin, instant photo, postage stamp, felt pennant, tin badge), 13 fonts, photo colors, crop, and on-device pop-out of people/pets. Fridge door with real physics (swing, flick, knock, clack sounds + haptics), multiple fridges, tap a magnet and the trip opens (dates, route, photos, notes). Stickers (transparent PNG), lock-screen wallpaper, family share link (magnets only, never photos). Print bag: 1 for $11.99, 3 for $24.99, 6 for $42.99 shipped, via Printful + Square once Jeremy OKs the free Printful account; 300 dpi print files today. Inspired by a concept post from @nowon_wtf.",
+    "status": "Built · Web PWA live (free) · private repo · print checkout waits on Printful account (free) + Square link · stores held until print checkout is live",
+    "tone": "wait",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Web app",
+        "https://stuckaway.dojostudios.workers.dev/"
+      ],
+      [
+        "Support",
+        "https://stuckaway.dojostudios.workers.dev/support"
+      ]
+    ],
     "type": "App",
-    "lane": "Built",
+    "stage": "Built",
+    "line": "Turn trip photos into fridge magnets you can flick around; tap one and the trip opens. Order real ones printed.",
+    "next": "Jeremy: OK a free Printful account (we pay Printful per order from the customer's payment) so checkout can go live; then native build + App Store / Play",
+    "who": "Travelers and families who want their trips on the fridge (web now; App Store and Google Play next)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Keyhold: Account Map",
+    "what": "Account map for people whose AI agents made accounts, API keys, keystores and subscriptions they've lost track of. Records who/what/where only: service, login identifier, sign-in method (password, Google/Apple/Facebook/GitHub, passkey), WHERE the secret lives (Hark vault, Bitwarden, 1Password, Apple Passwords, GitHub secret, Worker secret...), 2FA, which agent made it, project, status, last verified, cost and renewal. Never stores a password, key, recovery code or card number: a secret guard refuses them in every field, and password-manager CSV imports drop secret columns on the device before anything is saved. Health score (rejected passwords, no/SMS-only 2FA, orphaned keys, duplicates, sign-in chains, accounts tied to a number being retired), identity graph, rotate/close/move-number checklists, agent-notes paste import, passphrase encryption (AES-256) + Face ID, encrypted backups, Tollkeep hand-off. Jeremy's own map (129 entries from Hark's saved-login list, vault labels and memory) loads only through his private link. Working name until Jeremy confirms (Keyhold is crowded: KeyHold app blocker, Keyhold password managers on Mac/Play).",
+    "status": "Built · Web PWA live (free) · iOS record + bundle created, first TestFlight build running · Play app created on Dojo Studios Games (package com.dojostudios.keyhold) · $3.99 upfront staged; sale waits on Apple's Paid Apps Agreement",
+    "tone": "wait",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Web app",
+        "https://account-map.dojostudios.workers.dev/"
+      ],
+      [
+        "Support",
+        "https://account-map.dojostudios.workers.dev/support"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "The map of every account and key your AI agents made: which login, where the secret lives, what's at risk. Never the secrets themselves.",
+    "next": "Jeremy: confirm the name (Keyhold or another), sign Apple's Paid Apps Agreement; then work the red items on his own map (Apple ID + Play/YouTube still on the old iPhone number, Facebook/Instagram/Spaceship/VoIP.ms passwords rejected)",
+    "who": "Solo founders and AI builders whose agents create accounts and keys (App Store, Google Play, web)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Tollkeep: Renewal Calendar",
+    "what": "Subscription and recurring-expense tracker built as a spiral desk calendar: each renewal day shows the service's sigil, month pages tear away, totals roll like an odometer, tapping a day expands a card with every charge. Keep / Review / Cancel verdicts, monthly + yearly burn, next 7/30 days, by-category and by-card insights, a ledger of real charges with double-charge detection, tax-deductible flags, tax-year CSV + .ics export, local reminders. Parchment + Obsidian themes, Web Audio sounds, haptics. No bank login, no account, no tracking; data stays on the device. Jeremy's own business expenses load only through his private vault link. Dec 24: 1.1.0 (tax report, widgets, trial alarms, receipt import, price-hike alerts, any currency, E2E sync, 6 languages, free + $3.99 unlock). Earlier polish pass: safe areas + small screens, accessibility, offline fix, sigil pop-in; 28s commercial (9:16, 16:9, App Preview) scored with a new private Suno track.",
     "status": "Built · v1.1.0 · Web PWA live (free for 5 tolls, $3.99 unlock) · iOS 1.1.0 (4) submitted Dec 24 10:10 AM PT, Waiting for Review, $3.99 upfront (goes free + $3.99 unlock once the Paid Apps Agreement is signed) · Play: signed AAB 1.1.0 (versionCode 3) + 6-language listings ready, upload waits on a Google sign-in",
+    "tone": "wait",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Web app",
+        "https://tollkeep.dojostudios.workers.dev/"
+      ],
+      [
+        "Support",
+        "https://tollkeep.dojostudios.workers.dev/support"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
     "line": "Every subscription and bill on one desk calendar: see what renews, what it costs, and what to cancel.",
     "next": "Jeremy: sign Apple's Paid Apps Agreement + bank/tax + EU trader status (then the $3.99 unlock goes live and the app switches to free); keep the Google sign-in approval live so the Play 1.1.0 upload, unlock product and listings can go in; OK to post the promo video publicly",
-    "updated": "2026-12-24"
+    "who": "People and small businesses juggling subscriptions (App Store, Google Play, web)",
+    "money": "No revenue"
   },
   {
-    "name": "Websites (Your AI Guy)",
-    "type": "Service",
-    "lane": "Built",
-    "status": "Live · selling",
-    "line": "Small-business websites: $499 build + $39/mo.",
-    "next": "Win the next site client through outreach.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Yawn Radar: Baby Nap Predictor",
-    "type": "App",
-    "lane": "Built",
-    "status": "Held for Apple agreement",
-    "line": "Nap predictor for kids 0–3.",
-    "next": "Jeremy signs Apple's Paid Apps Agreement; sets the unlock price.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Alderwise: Life Skills 3–18",
-    "type": "App",
-    "lane": "Prototype",
-    "status": "Listing staged · no build yet",
-    "line": "Life-skills path for parents, ages 3–18.",
-    "next": "GitHub Actions billing, Apple agreement and pricing OK before a build.",
-    "updated": "2026-12-17"
-  },
-  {
+    "lane": "built",
+    "kind": "biz",
     "name": "Bella on Twilio (hackathon entry)",
+    "what": "Bella AI receptionist on Twilio. Customer profile ID check was approved Dec 24, unlocking business texting and calling features alongside the live demo line 541-833-0643.",
+    "status": "Twilio customer profile approved Dec 24 · business texting and calling unlocked",
+    "tone": "live",
+    "updated": "2026-12-24",
+    "links": [],
     "type": "Service",
-    "lane": "Prototype",
-    "status": "Waiting on Twilio ID check",
-    "line": "Twilio hackathon entry: Bella on Conversation Relay, due Jan 25.",
-    "next": "Jeremy: Twilio Trust Hub ID check + tick the AI/ML addendum; then buy one number, live test calls, video.",
-    "updated": "2026-12-23"
+    "stage": "Built",
+    "line": "Bella AI receptionist running on Twilio with live demo line 541-833-0643.",
+    "next": "Complete hackathon demo polish and wire business texting flows.",
+    "who": "Dojo Receptionist / hackathon judges",
+    "money": "No revenue"
   },
   {
-    "name": "Bellicon B2B sales",
-    "type": "Business",
-    "lane": "Prototype",
-    "status": "Prep · January campaign · pay terms TBD",
-    "line": "Selling bellicon rebounders to local fitness and care businesses.",
-    "next": "Confirm pay terms with bellicon (affiliate vs dealer); January campaign.",
-    "updated": "2026-12-20"
-  },
-  {
-    "name": "Books for schools email campaign",
-    "type": "Media",
-    "lane": "Prototype",
-    "status": "Scheduled in Smartlead: 180 leads, first send Mon Jan 18, 2027",
-    "line": "Cold email to school librarians worldwide for Jeremy's two books.",
-    "next": "Sends start Jan 18 (UK/Ireland, Asia, Gulf/India), Jan 19 (North America), Feb 2 (QLD/VIC), Feb 9 (NSW, NZ). Watch replies: \"license\" = Square invoice, \"copy\" = Vault sigil.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Crownsunder",
+    "lane": "built",
+    "kind": "game",
+    "name": "Mixling Arena",
+    "what": "Kids' (4-9, wordless) element card-mixing auto-battler. v4 (Dec 23): a five-point who-beats-who wheel (water > fire > air > earth > light > water, shadow is the wild card in the middle), shown from arena 1 with light locked until it joins. Any two Mixlings with no shared element mix into the one with all their elements: 15 pairs, 15 legends + 5 rarer rival legends (marked with a silver badge), 15 four-element titans (arena 10), 6 five-element ascended (arena 11) and the six-element Aetherion = 63 painted Mixlings, each with its own battle ability. Team traits, element altar, 12 arenas, combo book with sparkle hints. Tapping your own card now shows its info card (stats, stars, ability, elements, match-ups); drag still moves. v3 saves migrate. Credits keep 'Inspired by Elemental TD'.",
+    "status": "Live on the Dojo Arcade · v4 (63 Mixlings, five-point wheel) Dec 23",
+    "tone": "live",
+    "updated": "2026-12-23",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/mixlings/"
+      ],
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/play.html?g=mixling-arena"
+      ]
+    ],
     "type": "Game",
-    "lane": "Prototype",
-    "status": "v0.2 · unlisted",
-    "line": "Three-realm RvR browser MMO.",
-    "next": "AI Browser Game Jam 6: Jeremy OKs page text, submit by Jan 3, 8 PM PT.",
-    "updated": "2026-12-20"
+    "stage": "Launched",
+    "line": "Kids' element-mixing card battler: 63 combos on a five-point wheel, titans and ascended.",
+    "next": "Real-phone playtest; paid App Store version next (arcade + store rule).",
+    "who": "Kids 4-9 and their grown-ups",
+    "money": "No revenue"
   },
   {
-    "name": "Dead Echoes (podcast)",
-    "type": "Media",
-    "lane": "Prototype",
-    "status": "status unverified (Dec 10 relaunch plan: only Ep 1 public; Ep 2-4 produced on box; no later proof of release)",
-    "line": "Dead Echoes: The Borrowed History Files, a dark late-night radio drama podcast.",
-    "next": "Relaunch: build the next episode; Ep 4 Hark craft brief drafted, not sent.",
-    "updated": "2026-12-10"
-  },
-  {
-    "name": "Dead Echoes One-Shot Box",
-    "type": "Media",
-    "lane": "Prototype",
-    "status": "status unverified",
-    "line": "TTRPG one-shot boxes: adventure + comic prologue + soundtrack.",
-    "next": "Confirm status with Jeremy (box #1 built, not listed).",
-    "updated": "2026-11-17"
-  },
-  {
-    "name": "Demo sites for groomers",
-    "type": "Client work",
-    "lane": "Prototype",
-    "status": "Approved · previews built locally",
-    "line": "Pre-built website previews for local shops with no website, pet groomers first.",
-    "next": "Jeremy reviews the 5 private groomer previews; nothing hosted or sent.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Dojo Arcade kids' polish pass",
-    "type": "Game",
-    "lane": "Prototype",
-    "status": "In progress",
-    "line": "Quality pass on 12 kids' arcade games.",
-    "next": "Finish the pass, then deploy all 12 together.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Dojo Pet",
-    "type": "App",
-    "lane": "Prototype",
-    "status": "status unverified",
-    "line": "Ninja fitness pet that grows when you train.",
-    "next": "Confirm status with Jeremy.",
-    "updated": "2026-12-07"
-  },
-  {
-    "name": "Dojo Punch",
-    "type": "App",
-    "lane": "Prototype",
-    "status": "App Store: Waiting for Review (submitted Dec 21, 1.0 build 1, Apple ID 6850384275, auto-release) · Google Play: internal + closed testing (needs 12 testers x 14 days for production) · price not set · Cold campaign live via Resend (hello@jeremytheaiguy.com): 20 first emails sent, 0 replies. Batch A Dec 21 (5), A2 Dec 22 AM (5), Batch B wave 1 Dec 22 11:19 AM (10: American Traditional Barbershop, Hideaway Bakery, Legacy Barbering, Magpie Coffee Shop, Meraki Coffee Co, Moke's Coffee & Kitchen, Supernature Barbershop, Tim's Trims Barbershop, Vero Espresso House, Wandering Goat Coffee). Wave 2 (10) Wed Dec 23 9:00 AM, wave 3 (10) Thu Dec 24 9:30 AM: 40 total. Follow-ups day-3/day-7 auto: A 12-24/12-28, A2 12-26/12-29, B1 12-26/12-29, B2 12-26/12-30, B3 12-28/12-31. Smartlead 4893546 superseded (stays Draft)",
-    "line": "Digital punch card in Apple + Google Wallet, tailored per customer.",
-    "next": "Apple review; Play needs 12 testers × 14 days; waves 2–3 send Dec 23–24 (40 total); follow-ups through Dec 31.",
-    "updated": "2026-12-22"
-  },
-  {
-    "name": "Dojo Reels",
+    "lane": "built",
+    "kind": "biz",
+    "name": "Bella Front Desk (high-ticket offer)",
+    "what": "AI front desk set up and run for multi-location businesses (dealer groups, dental/vet/PT groups, trades, law, property managers). Buyer page live at jeremytheaiguy.com/front-desk with the free Missed-Call Audit as the CTA; redesigned Dec 23 as a premium launch page (cinematic hero, animated missed call to summary email demo, animated sourced stats, striking audit section). Cold campaign drafted (10 Eugene + 25 national accounts). First send: LongStreet Property Management (Corvallis/Albany, 1,190 doors) emailed Dec 23. Dec 24: page now lists callback booking (email confirmation) and emailed secure payment links; still no texting, transfer, calendar sync or demo line.",
+    "status": "Premium offer page live · 1 pitch out",
+    "tone": "wait",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Offer page",
+        "https://jeremytheaiguy.com/front-desk"
+      ]
+    ],
     "type": "Service",
-    "lane": "Prototype",
-    "status": "Dropped from site",
-    "line": "Short-form video shoots for local shops.",
-    "next": "Jeremy called it a dead end (Dec 21); removed from the site.",
-    "updated": "2026-12-21"
+    "stage": "Built",
+    "line": "High-ticket AI front desk implementation; buyer page live, starts with a free Missed-Call Audit.",
+    "next": "LongStreet follow-ups auto-send Mon Dec 28 and Wed Dec 30 (skipped if they reply). Jeremy: approve pricing/guarantee, Email 1 per segment, and an ElevenLabs top-up; first wave planned Tue Jan 19, 2027.",
+    "who": "Multi-location businesses with $1M+ revenue (Eugene-area and national)",
+    "money": "No revenue"
   },
   {
-    "name": "Fivefront",
-    "type": "Game",
-    "lane": "Prototype",
-    "status": "Live unlisted",
-    "line": "Browser RTS with five factions.",
-    "next": "Hub listing OK.",
-    "updated": "2026-12-19"
-  },
-  {
-    "name": "Fivefront: The Heartbreak War",
-    "type": "Game",
-    "lane": "Prototype",
-    "status": "Live unlisted",
-    "line": "Story campaign for the Fivefront RTS.",
-    "next": "Jeremy's OK to list it on the arcade hub.",
-    "updated": "2026-12-20"
-  },
-  {
-    "name": "Heart Weather",
-    "type": "Game",
-    "lane": "Prototype",
-    "status": "status unverified",
-    "line": "Feelings deck-builder for kids.",
-    "next": "Confirm status with Jeremy.",
-    "updated": "2026-12-13"
-  },
-  {
-    "name": "Lanternhold: GM Soundboard",
+    "lane": "built",
+    "kind": "game",
+    "name": "Fudebana: Learn Japanese",
+    "what": "Beginner Japanese learning app styled as a cozy RPG (筆花, \"brush flower\"): hiragana, katakana, first kanji and words through quests, finger-traced stroke order, quiz battles against cute monsters, spaced-repetition reviews, daily flame streak, Word of the Day home/lock-screen widget, and optional two-player Party mode (anonymous 6-letter code, cheers, weekly raid). Native Japanese voice (normal + slow clips), English + Arabic UI. 1.0 free, no ads, no account; a one-time Full Journey unlock planned once Apple's Paid Apps Agreement is signed.",
+    "status": "Built · iOS 1.0 (2) in App Review (submitted Dec 22 9:31 PM PT, auto-release) · Play: 1.0 (2) live on Internal, Closed Alpha in Google review",
+    "tone": "wait",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Web app",
+        "https://fudebana.dojostudios.workers.dev/"
+      ],
+      [
+        "Support",
+        "https://fudebana.dojostudios.workers.dev/support"
+      ]
+    ],
     "type": "App",
-    "lane": "Prototype",
-    "status": "v4 preview live (unlisted)",
-    "line": "Dark-fantasy tabletop soundboard (PWA) with Dungeon Guides: short adventures that play their own sound.",
-    "next": "Jeremy sets the one-time price and Gumroad product; Forest + Binding beds after Jan 17.",
-    "updated": "2026-12-22"
+    "stage": "Built",
+    "line": "Learn hiragana and katakana as a cozy RPG: trace, battle and study with a friend.",
+    "next": "Watch App Review + Play review; recruit 12 Play testers for 14 days before production; native-speaker listen on kana び ちょ れ り",
+    "who": "Beginner Japanese learners (teens and adults), App Store + Google Play",
+    "money": "No revenue"
   },
   {
-    "name": "NULL WITNESS",
+    "lane": "built",
+    "kind": "game",
+    "name": "Lanternvow: Hooded Champions",
+    "what": "Original 3D action roguelike remixed from Condz's AI-made champion roguelike (credited in About only): five faceless hooded champions (Brinewarden, Lampwright, Gloamstalker, Chimewright, Ironcowl), each with Strike/Spell/Art/Step/Vow + passive; skillshots, dashes, ground-targeted and channel moves. 3 acts x 10 rooms with doors, elites, 3 mid-wardens and 3 multi-phase champion duels; 5 patrons / 25 slot boons + 20 passives + 10 Duo boons; 24 Runes that rewrite abilities. Daily seeded run, the Undertow (4-min swarm), Training, Sanctum meta vows bought with Glints earned by play, Oaths. Twin-stick touch + drag-to-aim, keyboard/mouse, gamepad; adaptive quality governor; assist + accessibility toggles. Cel-shaded Synthetic Era palette, 00GameDevs VFX, Dojo Studios music. $2.99 one purchase, no ads/IAP, Data Not Collected.",
+    "status": "Shipped web + Arcade; iOS 1.0 (3) attached, listing + Data Not Collected done, $2.99 set, App Review waits on Jeremy signing Apple's Paid Apps Agreement; Play $2.99 app 4975426939627022720 on Internal + Closed Alpha, 14 changes in Google review",
+    "tone": "wait",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Play web",
+        "https://lanternvow.dojostudios.workers.dev/"
+      ],
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/"
+      ]
+    ],
     "type": "Game",
-    "lane": "Prototype",
-    "status": "AAA art/audio/ship-prep pass done Dec 24; arcade listing handoff written for Hark; waiting on Playtest QA and Jeremy's ship OK",
-    "line": "Hacking roguelike deckbuilder in Synthetic Era art.",
-    "next": "Playtest QA, then Jeremy's ship OK; Hark lists it on the Dojo Arcade.",
-    "updated": "2026-12-24"
+    "stage": "Built",
+    "line": "3D action roguelike: pick a hooded champion, aim skillshots, step through telegraphs and duel up the drowned spire.",
+    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business), then we submit to App Review; Play production after 12 testers x 14 days.",
+    "who": "Action roguelike and MOBA-style players on phones",
+    "money": "No revenue"
   },
   {
-    "name": "Pip's Peek app",
+    "lane": "built",
+    "kind": "game",
+    "name": "Kesslerfall: Core Brawl",
+    "what": "Remix of Moonslam (Matthew Berman, credited in-app): a 3v3 three.js arena brawler. Faceless hooded wardens (cyan vs brass) knock a falling derelict satellite core into the rival tower's three shield plates. Fuse turns the core critical; mid-match orbital shifts (Gravity Tilt, Low Gravity, Pylon Rise, Hull Breach, Ion Surge); five wardens with signature skills; 12-trial Ladder, Quick Match, Training. Offline vs smart bots. $2.99 one purchase, no ads, no IAP, Data Not Collected. Free web edition on the Dojo Arcade.",
+    "status": "Built · store review pending",
+    "tone": "wait",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Play (web)",
+        "https://kesslerfall.dojostudios.workers.dev/"
+      ],
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/"
+      ],
+      [
+        "Support",
+        "https://kesslerfall.dojostudios.workers.dev/support"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "3v3 arena brawler: knock a falling satellite core into the rival tower while the sky shifts mid-match.",
+    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business), then we submit to App Review. Play: Alpha closed test goes to Google review; production needs 12 testers x 14 days.",
+    "who": "Players (App Store, Google Play, Dojo Arcade)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Kettlemoor: A Town of Seasons",
+    "what": "Remix of soloplayer_lee's four-season town: a cozy tilt-shift pixel RPG. A faceless hooded courier helps a brass-engine town win back its four season cogs. Living day/night town of 36 neighbours with routines and chatter, Kettle Dial season sweeps, timed-hit turn-based battles (Perfect chains, Guard, weakness Breaks), 4 bosses, side requests, post-game season dial. $2.99 one purchase, no ads, no IAP, Data Not Collected. Free web copy on the Dojo Arcade.",
+    "status": "Arcade live · iOS 1.0 (7) attached + listing ready, App Review waits on Paid Apps Agreement · Play 1.0 (7) internal live, Alpha in review",
+    "tone": "wait",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/games/kettlemoor/"
+      ],
+      [
+        "Support",
+        "https://kettlemoor.dojostudios.workers.dev/support"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Cozy four-season town RPG: help the neighbours and win back the seasons in timed-hit battles.",
+    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business), then we submit to App Review. Play: Alpha closed test in Google review; production needs 12 testers x 14 days.",
+    "who": "Players (App Store, Google Play, Dojo Arcade)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Spellhome: Synthetic Era Phone Theme",
+    "what": "Installable pixel-magic home screen (PWA) remixed from Justin Finkelman's MIT Moveset UI: big clock, app runes that open your apps (Android intents, tel/sms/mail, links), Quest Log where tasks bloom into XP, Scrolls notes, Focus Ward timer, night/day, 12 Synthetic Era realms with weather, wallpapers sized for S26 Ultra/Pixel/iPhone, synthesized sound, offline. Free Apprentice edition (3 realms); Grimoire $3.99 lifetime; Archmage Bundle $12.99 adds the Spell Kit for web devs + art masters. Square checkout, unlock code by webhook, no account/ads/tracking. Free edition listed on the Dojo Arcade. v1.1 (Dec 22) readability pass: clear pixel clock digits, readable labels on plates over every wallpaper, bigger nav, 44px tap targets, WCAG AA contrast checked on all 12 realms in night and day.",
+    "status": "Live · v1.1 readability pass · no sales yet",
+    "tone": "live",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Store page",
+        "https://spellhome.pages.dev/"
+      ],
+      [
+        "Open the app",
+        "https://spellhome.pages.dev/app/"
+      ],
+      [
+        "Buy Grimoire $3.99",
+        "https://square.link/u/FQQV9vVC"
+      ],
+      [
+        "Buy Archmage $12.99",
+        "https://square.link/u/sCCLP8S0"
+      ]
+    ],
     "type": "App",
-    "lane": "Prototype",
-    "status": "Shelved",
-    "line": "Kids' counting app.",
-    "next": "Shelved: screens don't teach counting well.",
-    "updated": "2026-12-08"
+    "stage": "Launched",
+    "line": "A Synthetic Era pixel-art home screen you install from the web; every tap is a spell.",
+    "next": "Promote it (needs Jeremy's OK to post); optional Gumroad listing for the Spell Kit.",
+    "who": "Android and iPhone owners who love pixel art and dark fantasy; web devs (Spell Kit)",
+    "money": "No revenue"
   },
   {
-    "name": "Reader List",
-    "type": "Outreach",
-    "lane": "Prototype",
-    "status": "status unverified (list size unknown on Dec 14 and Dec 21 checks; Gumroad dashboard not readable; last count on box 0)",
-    "line": "Email list of readers for Jeremy's books, grown via Gumroad (free Chapter 1, back matter).",
-    "next": "Jeremy's yes on the sign-up line for the free Chapter 1 page; Gumroad email gate presumed still in place.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Real or Fake? (phone app)",
-    "type": "App",
-    "lane": "Prototype",
-    "status": "In progress",
-    "line": "Daily AI-vs-real photo quiz app.",
-    "next": "Store setup when Jeremy wants it.",
-    "updated": "2026-12-08"
-  },
-  {
-    "name": "Review Booster · Keepsake Thank-You Cards",
-    "type": "Service",
-    "lane": "Prototype",
-    "status": "Demos live · mailing not live",
-    "line": "Keepsake thank-you card + review ask after every job.",
-    "next": "Mailing not live yet; Shy & Co's first 25 cards free from January.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Sellbird outreach pilot",
-    "type": "Outreach",
-    "lane": "Prototype",
-    "status": "Sellbird 0.5.0 installed and runs; 16 Oregon non-trades targets ranked, 16 draft emails, 0 sent; outreach domain trydojoreceptionist.com registered Dec 24",
-    "line": "Outreach + front desk pilot: Sellbird finds and drafts local-business emails, a person approves every send, Bella handles replies.",
-    "next": "Jeremy: verify the domain registrant email, set up the Spacemail mailbox, approve draft prices; discovery (OpenStreetMap 406) and an AI model for Sellbird still blocked.",
-    "updated": "2026-12-24"
-  },
-  {
-    "name": "Smaller Scholars",
-    "type": "Business",
-    "lane": "Prototype",
-    "status": "status unverified",
-    "line": "Montessori-inspired home learning community in Veneta.",
-    "next": "Confirm status with Jeremy.",
-    "updated": "2026-12-07"
-  },
-  {
-    "name": "Synthetic Era: Behemoth Writ",
+    "lane": "built",
+    "kind": "game",
+    "name": "Gyrewright: Clockwork Duels",
+    "what": "Remix of Faruk (@farukbfx)'s voxel spinning-top builder: an original Synthetic Era clockwork-gyro duel game in three.js. Build a brass-and-glass gyro from 21 parts (Crown, Rim, Heart, Pivot) under a 36 g budget; launch with a ripcord gesture (pull length = spin, release on the LOOSE beat = Perfect); steer, Surge, and fire a Resonance signature move (Swing Strike, Anchor, Blink Step, Draw, Gale Ring, Rewind). Five dishes that fight back (Tilting Orrery, turning Clockface with a sweeping hour hand, Fracture Glass whose lip breaks, the Escapement pendulum). Lantern Circuit of 9 faceless hooded duelists, Quick Duel, 2 players on one phone. $2.99 one purchase, no ads, no IAP, Data Not Collected. Free web copy on the Dojo Arcade (first 4 duelists).",
+    "status": "Arcade live · iOS store-ready (waits on Apple Paid Apps Agreement) · Play testing tracks in Google review",
+    "tone": "wait",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/games/gyrewright/"
+      ],
+      [
+        "Support",
+        "https://gyrewright.dojostudios.workers.dev/support"
+      ]
+    ],
     "type": "Game",
-    "lane": "Prototype",
-    "status": "v0.1 · unlisted",
-    "line": "Co-op monster hunt for 1–4 players.",
-    "next": "First human playtest + balance pass.",
-    "updated": "2026-12-20"
+    "stage": "Built",
+    "line": "Clockwork spinning-top duels: build a gyro from parts, wind the ripcord, knock rivals out of tilting, breaking dishes.",
+    "next": "Jeremy: sign Apple Paid Apps Agreement (App Store Connect > Business) + set EU trader status, then Hark submits iOS 1.0 (3) to App Review. Play: Google reviewing Internal + Closed Alpha; Production needs 12 testers x 14 days.",
+    "who": "Players (App Store, Google Play, Dojo Arcade)",
+    "money": "No revenue"
   },
   {
-    "name": "Synthetic Era: Black Box",
+    "lane": "built",
+    "kind": "game",
+    "name": "Hoodfall: Hero Pinball",
+    "what": "Remix of Camellia's hero-pinball browser game: flippers launch hooded hero-balls (Warden, Skirmisher, Hexer, Frostkeeper, Mender) into formations of the Murk creeping down the Gloamspire. Bells and Chime, combos and Fever, Hood Surge, Camp upgrades earned by play, 5 realms / 20 stages / 5 bosses, endless Deep Spire. Dec 22 upgrade: Skybridge ramp + lance volleys, Lantern Lock and Rally multiball, a table piece per realm, 3-phase bosses, hero Bonds, 28 Deeds with cloak trims, stage cards, slow-mo boss kills. $2.99 one purchase, no ads, no IAP, Data Not Collected. Free web copy (Realms 1-2) on the Dojo Arcade. Not the same game as Caromancer.",
+    "status": "1.0 (4) upgrade shipped: Arcade live · App Store waits on Paid Apps Agreement · Play internal live, Alpha in review",
+    "tone": "wait",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/games/hoodfall/"
+      ]
+    ],
     "type": "Game",
-    "lane": "Prototype",
-    "status": "v0.1 · unlisted",
-    "line": "Controller-first sci-fi horror.",
-    "next": "Test on Backbone + S26 Ultra; Jeremy reviews the story.",
-    "updated": "2026-12-20"
+    "stage": "Built",
+    "line": "Fantasy pinball battler: flip hooded heroes into monster formations and break five bosses.",
+    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business), then we submit to App Review.",
+    "who": "Pinball and arcade RPG players",
+    "money": "No revenue"
   },
   {
+    "lane": "built",
+    "kind": "game",
+    "name": "Cowlguard: Idle Warband",
+    "what": "Remix of loktar00's 3D ARPG idle battler, with elements from Condz's creature/boon/job mix: a faceless hooded Cowl and up to 3 befriended Kith (10 original creature companions, 5 elements, 2 evolutions each) delve drowned Synthetic Era ruins room by room; pick 1 of 3 boons between rooms; tap to dash, target and cast on top of auto-battle. Path tree (Initiate > Bulwark/Lampwright/Wayfinder > 6 advanced), visible gear, forge, 12 areas + endless Undertow, Rekindle prestige, offline gains. Real-time 3D (three.js), all models built from code. $2.99 one purchase, no ads, no IAP, Data Not Collected. Free web copy (Areas 1-6) on the Dojo Arcade. Not the same game as Caromancer.",
+    "status": "Arcade live · iOS 1.0 (2) in App Review · Play Closed Alpha in review",
+    "tone": "wait",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Play",
+        "https://cowlguard.dojostudios.workers.dev/"
+      ],
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "3D idle ARPG: a hooded hero and its creature companions delve drowned ruins, picking boons room by room.",
+    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business) so the approved app can go on sale. Play: Closed Alpha review, then 12 testers x 14 days.",
+    "who": "Idle/action RPG players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Caromancer: Bounce & Loot",
+    "what": "Remix of Ball Of Ages: a hooded hero sealed in a brass-rimmed orb ricochets through foes on its own. Build 1.0 (2) overhaul: juicier combat (hit-stop, combo, Perfect dodge), Relic/Primordial Powers, 5 item sets, 10 synergies, reforging, Armory, Open-all, 4 new foes with readable tells, elite tags, a Sentinel per world, two-phase Guardians, bounties + 32 feats, welcome-back tally, Auto-Ricochet and shake/flash accessibility, iPad scaling. Pacing fixed: World 5 Guardian in ~80 min of sim play (was ~5 h). 5 worlds / 50 stages, endless Undertow. $2.99 one purchase, no ads, no IAP, Data Not Collected. Free web copy on the Dojo Arcade.",
+    "status": "1.0 (2) live on Arcade · iOS build 2 for App Review (waits on Paid Apps Agreement) · Play internal + Alpha",
+    "tone": "wait",
+    "updated": "2026-12-23",
+    "links": [
+      [
+        "Play",
+        "https://caromancer.dojostudios.workers.dev/"
+      ],
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Bouncing hero-orb loot battler: Powers, sets, two-phase Guardians.",
+    "next": "Jeremy signs Apple's Paid Apps Agreement (App Store Connect > Business), then we submit build 2 to App Review.",
+    "who": "Idle/loot RPG players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
     "name": "Synthetic Era: Chaingrade",
-    "type": "Game",
-    "lane": "Prototype",
+    "what": "Cel-shaded 3D looter-shooter with drop-in online co-op (1–4) in the Synthetic Era: 4 classes with 3 talent trees each, procedural guns from 7 manufacturers (5 rarities, 6 elements), 7 campaign zones, 9 story missions, 7 bosses and an Archive Runs endgame. Keyboard/mouse, gamepad and touch.",
     "status": "Live · unlisted web build · v7 portrait-matched characters",
+    "tone": "build",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Play",
+        "https://chaingrade.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
     "line": "Borderlands-style co-op looter-shooter in the Synthetic Era.",
     "next": "Graphics overhaul done (cel-shaded v2 live). App Store waits on Jeremy accepting Apple's Paid Apps Agreement.",
-    "updated": "2026-12-24"
+    "who": "Co-op shooter and looter fans, Synthetic Era fans",
+    "money": "No revenue"
   },
   {
-    "name": "Synthetic Era: Print Zero",
-    "type": "Game",
-    "lane": "Prototype",
-    "status": "Live unlisted",
-    "line": "Chibi action-RPG in the Synthetic Era universe.",
-    "next": "Jeremy reviews the story and title.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Synthetic Era: Provision",
-    "type": "Game",
-    "lane": "Prototype",
-    "status": "v0.1.1 · unlisted",
-    "line": "Drop-in PvE browser MMORPG, 8 classes.",
-    "next": "Jeremy plays it; title + trademark check before any sale.",
-    "updated": "2026-12-20"
-  },
-  {
-    "name": "The AI-Native Homeschool",
+    "lane": "built",
+    "kind": "biz",
+    "name": "Real or Fake? Classroom",
+    "what": "Daily real-vs-AI image game, lessons and a no-student-data teacher dashboard for schools. 30-second commercial at /watch. /pricing: Founding Teacher pilot free through 2027-06-30, then Classroom $49/yr, Family $29/yr, School $499/yr, District $399/school/yr. Smartlead campaign 4903335 (160 NJ/IL/UT/OR librarians and tech coaches, 3 steps, 30 new/day) is Active; first sends Thu Jan 14, 2027. None sent yet.",
+    "status": "Launched (web), outreach scheduled Jan 14",
+    "tone": "live",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Site",
+        "https://rof-classroom.dojostudios.workers.dev/"
+      ],
+      [
+        "Commercial",
+        "https://rof-classroom.dojostudios.workers.dev/watch"
+      ],
+      [
+        "Pricing",
+        "https://rof-classroom.dojostudios.workers.dev/pricing"
+      ]
+    ],
     "type": "Business",
-    "lane": "Prototype",
+    "stage": "Launched",
+    "line": "Daily real-vs-AI image game + lessons + teacher dashboard for schools.",
+    "next": "Cold emails start Thu Jan 14 (160 leads, 30/day, day-3/day-7 follow-ups automatic). Answer replies the same day; sign up Founding Teacher pilots. Front 2 of the January campaign.",
+    "who": "School librarians, tech coaches and teachers (NJ, IL, UT, OR first)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Boomworks: The Speaker Engineering Lab",
+    "what": "v2 (live Dec 22): hyper-realistic 3D speaker engineering lab for the kids. Take apart and rebuild 5 real-looking speakers (loudspeaker, ported sub box, dome tweeter, horn, headphone driver) with exploded view, cutaway and inspect; Sound Lab runs a real Thiele/Small physics model (scope, spectrum, frequency response, impedance, polar plot, cone excursion) and you hear the model; 3 layers (Explorer zero-reading, Engineer, Genius with 6 engineering missions + speaker doctor + lab notebook); Real World photo cards; toolbox; 16 stickers; 249 narrated lines in the Imogen voice; volume capped, works offline",
+    "status": "Listed on the Dojo Arcade (Dec 23) · v2 live",
+    "tone": "live",
+    "updated": "2026-12-23",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/boomworks/"
+      ],
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "3D speaker engineering lab: take apart, rebuild, measure, invent.",
+    "next": "Kids try v2 on the S26 Ultra; paid App Store version next.",
+    "who": "Jeremy's kids (young kids, readers and non-readers)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "TextHired (Applyline)",
+    "what": "Live at texthired.com ($49/mo, $149 setup + $29/mo, or $39 one-job pass) with Square payments, fair-hiring guardrails, and QR/link apply while texting number approval completes. Its business-type presets, ranked shortlist, and pricing frame also serve as the foundation for the Sellbird outreach offer.",
+    "status": "Live at texthired.com · Square on · texting waits on carrier approval · blueprint for Sellbird outreach",
+    "tone": "live",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "texthired.com",
+        "https://texthired.com/"
+      ]
+    ],
+    "type": "Business",
+    "stage": "Built",
+    "line": "Hourly hiring platform ($49/mo, $149+$29/mo, or $39 pass) whose preset, shortlist, and compliance bones also power the Sellbird outreach offer.",
+    "next": "Complete texting number approval and reuse site/pricing template for the outreach pilot.",
+    "who": "Local employers & Dojo Studios",
+    "money": "Pilot"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "BIG Festival 2027 entries",
+    "what": "Driftforge, Snapwick, Forge the Mark and Clackstorm entered in gamescom latam BIG Festival (São Paulo, Apr 22–25, 2027), with unlisted YouTube trailers.",
+    "status": "Submitted, all 4 Sent",
+    "tone": "wait",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Portal",
+        "https://bigfestival.latam.gamescom.global/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Four Dojo games entered in gamescom latam BIG Festival 2027.",
+    "next": "Wait for judging; festival is Apr 22–25, 2027 in São Paulo.",
+    "who": "Festival judges, press and publishers",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Native or Invader",
+    "what": "Kids' scanner game (Fang & Foxglove sibling): scan a plant or animal, pick Native or Invader, hear why. 75 sourced cards, Oregon deepest (Veneta/Eugene, coast, Cascades, high desert), starter sets for all 50 states, gold stars, Field Guide, Expert mode, Imogen narration, painted field-guide art on every card (Dec 22)",
+    "status": "Listed on the Dojo Arcade (Dec 23)",
+    "tone": "live",
+    "updated": "2026-12-23",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/native-or-invader/"
+      ],
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Kids' scanner game: is this plant or animal native or an invader?",
+    "next": "Paid App Store version next.",
+    "who": "Kids, Oregon first, all 50 states",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Driftforge",
+    "what": "Sky-island kart racer: drift-boost racing, build and tune your rig in the Forge, story The Skywake Cup (mentor Old Hask, rival Vesper Lark) with a Wakebreaker boss finale, Family Mode, Quick Race, gamepad/touch/keyboard",
+    "status": "Live on the Dojo Games hub (New)",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/driftforge/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Sky-island kart racer with a story mode and Family Mode.",
+    "next": "BIG Festival judging.",
+    "who": "Families and kart-racing fans",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Snapwick: Fizz and the Lantern Worlds",
+    "what": "12 portal worlds, 60 original critters, painted art with WebGL effects, narrated by a warm storyteller voice (Imogen)",
+    "status": "Built · live (unlisted)",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/snapwick/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Photo-safari game: snap critters across 12 portal worlds.",
+    "next": "Try it on the S26 Ultra; Jeremy OKs the title.",
+    "who": "Young kids who can't read yet",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Rivet's Number Road",
+    "what": "S Pen counting game for the kids. v2 (Dec 22, after Jeremy's feedback): the next number shows as a big dotted number to write or trace, a wordless demo on first open (replay button on the slate), and a much more forgiving reader (messy, backwards, touching, 1-vs-7, traced and slow writing all count). Rivet only reads back a different number when he is sure; otherwise he stays quiet and the dotted number glows. No quizzes.",
+    "status": "Live v2 (forgiving + clearer)",
+    "tone": "live",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/rivet-number-road/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "S Pen counting game: write or trace the next number, Rivet reads it and it rolls onto the road.",
+    "next": "The kids try v2; tell Hark anything that still confuses them.",
+    "who": "Kids learning to write numbers",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Everwander: Rivet's Journey",
+    "what": "Explore game for the kids: walk Rivet through the 18 Atlas lands, sail between them, discover narrated places",
+    "status": "Live web game (not on stores)",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Play",
+        "https://dojo-invoices.dojostudios.workers.dev/kids-atlas/explore/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Explore game: walk Rivet through 18 painted lands.",
+    "next": "No next step set.",
+    "who": "Young explorers (family first)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Kids' Atlas (Everwander)",
+    "what": "Calm tap-to-explore universe of painted fictional maps for the kids: 18 biomes, ElevenLabs narration",
+    "status": "Page live (private)",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Calm tap-to-explore universe of painted maps.",
+    "next": "No next step set (private page).",
+    "who": "Family (private)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Applyline Flyer Drop",
+    "what": "Flyers inside Applyline: print yourself, mailed kit, or Lane County drop-off.",
+    "status": "Built in app · mail simulated, needs PostGrid",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Preview",
+        "https://applyline.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Service",
+    "stage": "Built",
+    "line": "Get your Applyline flyers: print, mailed kit, or Lane County drop-off.",
+    "next": "PostGrid account + key and Jeremy's OK on mail spend.",
+    "who": "Applyline customers",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Websites (Your AI Guy)",
+    "what": "Small-business websites, $499 + $39/mo. Live for Shy & Co and Sacred Iris Birth. Homepage now a plain product menu.",
+    "status": "Live · selling",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Site",
+        "https://jeremytheaiguy.com/"
+      ]
+    ],
+    "type": "Service",
+    "stage": "Launched",
+    "line": "Small-business websites: $499 build + $39/mo.",
+    "next": "Win the next site client through outreach.",
+    "who": "Small local businesses",
+    "money": "Paying"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Bella phone answering",
+    "what": "AI receptionist, $129/mo (first week free). Live lines for Shy & Co and Sacred Iris Birth. Proven Dec 23 on a real test call: books set callback times (email confirmations) and emails Square payment links. Texting and live transfer not yet. Dec 24: jeremytheaiguy.com homepage now says she books callbacks and emails payment links.",
+    "status": "Live · 2 clients",
+    "tone": "live",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Call Bella",
+        "tel:+15418330643"
+      ]
+    ],
+    "type": "Service",
+    "stage": "Launched",
+    "line": "Bella, the AI receptionist: $129/mo, first week free.",
+    "next": "Texting needs Jeremy's Twilio ID check, then 10DLC registration (~$20 + ~$1.50-2/mo, his yes).",
+    "who": "Local shops and trades that miss calls",
+    "money": "Paying"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Bella intake line (Your AI Guy)",
+    "what": "(541) 833-0643 answered by Bella - Your AI Guy Intake. She leads every call: short menu (websites, AI receptionist, Dojo Punch), asks what business you run, pitches the best fit for that trade, cross-sells the bundle, offers a live role-play demo as the caller's own shop, then books a callback slot (Mon-Fri 10-3 PT) or emails a Square link on request; emails Jeremy a summary after every call. Dec 24: deeper Dojo Punch pitch (rewards tailored by each customer's services and visits, collector levels, Drops) and a real website differentiator. Cell call held 51 s from Jeremy's phone (7:38 AM), so the number is back on the homepage, vCard, /card/, lead form and the HVAC cold template.",
+    "status": "Live · on the site again",
+    "tone": "live",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Call",
+        "tel:+15418330643"
+      ],
+      [
+        "Site",
+        "https://jeremytheaiguy.com/"
+      ]
+    ],
+    "type": "Service",
+    "stage": "Launched",
+    "line": "Bella answers Jeremy's own business line, pitches every product and hands him every lead.",
+    "next": "Call her and ask about Dojo Punch as a barber, then ask her to answer as your shop. Tell Hark anything she gets wrong.",
+    "who": "Prospects for websites, Bella and Dojo Punch",
+    "money": "Lead gen"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "HVAC client finder",
+    "what": "Tailored cold emails to Oregon HVAC shops with the Bella demo line; day-3 and day-7 follow-ups.",
+    "status": "Running",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "type": "Service",
+    "stage": "Launched",
+    "line": "Tailored cold emails that sell Bella to Oregon HVAC shops.",
+    "next": "Day-3 and day-7 follow-ups go out Dec 23–28.",
+    "who": "Oregon HVAC shops",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Monday Report",
+    "what": "Free “does AI name you?” snapshot leading into a $49/mo weekly email. 24 tests pass.",
+    "status": "Preview built · payments not live",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Preview",
+        "https://monday-report.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Business",
+    "stage": "Built",
+    "line": "Free “does AI name you?” snapshot, then a $49/mo weekly email.",
+    "next": "Jeremy: domain path, Gemini billing, Worker secrets; then turn on Square payments.",
+    "who": "Local businesses that want AI to recommend them",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Google Business Profiles",
+    "what": "Profiles created for Shy & Co and Sacred Iris Birth (service-area, no address).",
+    "status": "Awaiting owners' verification",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "type": "Client work",
+    "stage": "Built",
+    "line": "Google Business Profiles set up for two clients.",
+    "next": "Owners accept the invites and verify.",
+    "who": "Shy & Co (LA + Orange County) and Sacred Iris Birth (LA area)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "The Synthetic Era audiobook",
+    "what": "Full book narrated in Jay (Jeremy's ElevenLabs voice clone), about 2 h 11 min, unabridged. Two editions (Clean and Sound Design), each as a chaptered M4B + MP3 zip, plus a 90 s Chapter 1 preview. On Gumroad at $9.99, disclosed as AI-narrated. ACX skipped (bans AI narration).",
+    "status": "Live · Gumroad $9.99",
+    "tone": "live",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Gumroad",
+        "https://dojostudios.gumroad.com/l/synthetic-era-audiobook"
+      ],
+      [
+        "Dojo Library",
+        "https://dojo-library.dojostudios.workers.dev/#book=synthetic-era"
+      ]
+    ],
+    "type": "Media",
+    "stage": "Launched",
+    "line": "The Synthetic Era as a 2 h 11 min audiobook in Jeremy's cloned voice, on Gumroad for $9.99.",
+    "next": "Jeremy is putting it on Spotify for Authors himself.",
+    "who": "Synthetic Era readers and listeners",
+    "money": "No revenue yet"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Bella Front Desk (challenge entry)",
+    "what": "Four browser agents run a fictional HVAC shop's site. Agentic Web Challenge, closes Jan 11.",
+    "status": "Live demo · not submitted",
+    "tone": "wait",
+    "updated": "2026-12-20",
+    "links": [
+      [
+        "Demo",
+        "https://bella-agentic-desk.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Service",
+    "stage": "Built",
+    "line": "Agentic-web demo: four browser agents run a fictional HVAC shop's site.",
+    "next": "Jeremy records a <2 min video, OKs license + public repo; submit before Jan 11, 8 AM PT.",
+    "who": "Cognizant Open Agentic Web Challenge judges",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Bella monthly call report",
+    "what": "One-page PDF per client: answered calls, leads, callbacks, highlights. Add-on for Bella clients.",
+    "status": "Built · not sent to clients",
+    "tone": "wait",
+    "updated": "2026-12-03",
+    "type": "Service",
+    "stage": "Built",
+    "line": "One-page monthly PDF of each client's calls and leads.",
+    "next": "Jeremy's OK to send to clients.",
+    "who": "Bella clients",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Review Booster · Keepsake Thank-You Cards",
+    "what": "Thank-you card + review ask after each job. Demos for Shy & Co and Sacred Iris Birth.",
+    "status": "Demos live · mailing not live",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Shy demo",
+        "https://keepsake-demo.dojostudios.workers.dev/shy/"
+      ],
+      [
+        "Sacred Iris demo",
+        "https://keepsake-demo.dojostudios.workers.dev/sacred-iris/"
+      ]
+    ],
+    "type": "Service",
+    "stage": "Prototype",
+    "line": "Keepsake thank-you card + review ask after every job.",
+    "next": "Mailing not live yet; Shy & Co's first 25 cards free from January.",
+    "who": "Shy & Co and Sacred Iris Birth first, then local service businesses",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Dojo Punch",
+    "what": "Punch card in Apple + Google Wallet, tailored per customer, collector-card upgrades.",
+    "status": "App Store: Waiting for Review (submitted Dec 21, 1.0 build 1, Apple ID 6850384275, auto-release) · Google Play: internal + closed testing (needs 12 testers x 14 days for production) · price not set · Cold campaign live via Resend (hello@jeremytheaiguy.com): 20 first emails sent, 0 replies. Batch A Dec 21 (5), A2 Dec 22 AM (5), Batch B wave 1 Dec 22 11:19 AM (10: American Traditional Barbershop, Hideaway Bakery, Legacy Barbering, Magpie Coffee Shop, Meraki Coffee Co, Moke's Coffee & Kitchen, Supernature Barbershop, Tim's Trims Barbershop, Vero Espresso House, Wandering Goat Coffee). Wave 2 (10) Wed Dec 23 9:00 AM, wave 3 (10) Thu Dec 24 9:30 AM: 40 total. Follow-ups day-3/day-7 auto: A 12-24/12-28, A2 12-26/12-29, B1 12-26/12-29, B2 12-26/12-30, B3 12-28/12-31. Smartlead 4893546 superseded (stays Draft)",
+    "tone": "live",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Preview",
+        "https://dojo-punch.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Prototype",
+    "line": "Digital punch card in Apple + Google Wallet, tailored per customer.",
+    "next": "Apple review; Play needs 12 testers × 14 days; waves 2–3 send Dec 23–24 (40 total); follow-ups through Dec 31.",
+    "who": "Local shops: barbers, coffee, pet care",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "The AI-Native Homeschool",
+    "what": "School in a box for homeschool families and pods (working name Fernpage School).",
     "status": "Just started · preview live",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Preview",
+        "https://fernpage-school.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Business",
+    "stage": "Prototype",
     "line": "School in a box for homeschool families and pods (working name Fernpage School).",
     "next": "Jeremy: keep the Fernpage name? Yes/no on suggested prices.",
-    "updated": "2026-12-21"
+    "who": "Homeschool families and microschool pods (ESA states first)",
+    "money": "No revenue"
   },
   {
-    "name": "The Unoriginal (game)",
-    "type": "Game",
-    "lane": "Prototype",
-    "status": "status unverified",
-    "line": "Rhythm-survivor browser game in THE UNORIGINAL world.",
-    "next": "Confirm status with Jeremy.",
-    "updated": "2026-11-05"
+    "lane": "built",
+    "kind": "biz",
+    "name": "The Bot Cathedral",
+    "what": "A living 3D map of every bot in the house: tap a pedestal for its lore and hot tips, with choir-and-bells or silent entry.",
+    "status": "Live on GitHub Pages (unlisted link) · added 2026-12-21",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Open",
+        "https://zcloud8891.github.io/be0e427b421eb463b9c32e463c42954/ac0eb8fea852d9141cc6b494c541dbd6/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "Living 3D map of every bot in the house.",
+    "next": "No next step set.",
+    "who": "Jeremy (internal)",
+    "money": "No revenue"
   },
   {
-    "name": "The Whole Life Wardrobe",
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Books for schools email campaign",
+    "what": "Global cold email to school librarians for The Synthetic Era and The River Where He Stood: 180 verified leads (US 51, Canada 36, Ireland 32, Australia 14, NZ 13, UK 12, international schools 22) in 8 Smartlead campaigns by time zone, 3-step sequence (day 0/3/7, stop on reply) with free Chapter 1, the covers image, River Classroom License $24, Synthetic Era Classroom License $29 and two-book School License $99. Real or Fake? leads get the books as a P.S. in their Email 2.",
+    "status": "Scheduled in Smartlead: 180 leads, first send Mon Jan 18, 2027",
+    "tone": "wait",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Book hub",
+        "https://dojo-library.dojostudios.workers.dev/#teachers"
+      ],
+      [
+        "Free Ch. 1",
+        "https://dojostudios.gumroad.com/l/leykxk"
+      ]
+    ],
+    "type": "Media",
+    "stage": "Scheduled",
+    "line": "Cold email to school librarians worldwide for Jeremy's two books.",
+    "next": "Sends start Jan 18 (UK/Ireland, Asia, Gulf/India), Jan 19 (North America), Feb 2 (QLD/VIC), Feb 9 (NSW, NZ). Watch replies: \"license\" = Square invoice, \"copy\" = Vault sigil.",
+    "who": "School librarians and media-literacy teachers in English-language schools worldwide",
+    "money": "No revenue yet"
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Bellicon B2B sales",
+    "what": "Selling bellicon rebounders to fitness studios, PT/chiro and senior living in Eugene-Springfield.",
+    "status": "Prep · January campaign · pay terms TBD",
+    "tone": "build",
+    "updated": "2026-12-20",
+    "type": "Business",
+    "stage": "Prototype",
+    "line": "Selling bellicon rebounders to local fitness and care businesses.",
+    "next": "Confirm pay terms with bellicon (affiliate vs dealer); January campaign.",
+    "who": "Fitness studios, PT/chiro, senior living in Eugene-Springfield",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Winter Overflow Test",
+    "what": "Local lead pages with Bella: gutter cleaning live; furnace and plumber pages wait for a licensed shop.",
+    "status": "Status unclear",
+    "tone": "unclear",
+    "updated": "2026-12-03",
+    "links": [
+      [
+        "Gutter page",
+        "https://eugeneguttercleaning.com/"
+      ]
+    ],
     "type": "Service",
-    "lane": "Prototype",
-    "status": "status unverified",
+    "stage": "Prototype",
+    "line": "Local lead pages answered by Bella (gutter cleaning live).",
+    "next": "Confirm status with Jeremy.",
+    "who": "Homeowners → licensed local shops",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "The Whole Life Wardrobe",
+    "what": "Styling service: The Look $149, The Wardrobe $349, The Whole Life $799.",
+    "status": "Status unclear",
+    "tone": "unclear",
+    "updated": "2026-11-29",
+    "type": "Service",
+    "stage": "Prototype",
     "line": "Styling service: $149 / $349 / $799 tiers.",
     "next": "Confirm status with Jeremy.",
-    "updated": "2026-11-29"
+    "who": "People who want a styled wardrobe",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Grand Opening Kit",
+    "what": "Print + mail + QR kit for newly opened local businesses.",
+    "status": "Idea · not started",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "type": "Service",
+    "stage": "Idea",
+    "line": "Print + mail + QR kit for newly opened businesses.",
+    "next": "Not started.",
+    "who": "Newly opened local businesses",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "“We Miss You” Mailers",
+    "what": "Win-back postcards to lapsed customers ($79/mo floated).",
+    "status": "Idea · not started",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "type": "Service",
+    "stage": "Idea",
+    "line": "Win-back postcards to lapsed customers ($79/mo floated).",
+    "next": "Warm-lead email drafted, not sent.",
+    "who": "Shops with lapsed customers",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Bella Client App",
+    "what": "iOS + Android app for Bella clients: call log, summaries, call-back button.",
+    "status": "Idea · mockup next",
+    "tone": "unclear",
+    "updated": "2026-12-08",
+    "type": "App",
+    "stage": "Idea",
+    "line": "Phone app for Bella clients: call log, summaries, call back.",
+    "next": "Clickable mockup.",
+    "who": "Bella clients",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Coinhearth Tavern",
+    "what": "Kids' money tavern tycoon (coins, bills, change). Not in stores yet.",
+    "status": "Live on web",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Play",
+        "https://coinhearth.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Kids' money tavern tycoon: coins, bills and change.",
+    "next": "Store submission if Jeremy wants it.",
+    "who": "Kids learning money (about 5–8)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Montessori Classroom",
+    "what": "Guided pixel-art Montessori tour for parents, all four planes.",
+    "status": "Live (unlisted)",
+    "tone": "live",
+    "updated": "2026-12-20",
+    "links": [
+      [
+        "Play",
+        "https://montessori-classroom.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Guided pixel-art Montessori classroom tour, all four planes.",
+    "next": "No next step set.",
+    "who": "Parents curious about Montessori",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Synthetic Era: Print Zero",
+    "what": "Chibi action-RPG; story not reviewed yet.",
+    "status": "Live unlisted",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Play",
+        "https://se-print-zero.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Chibi action-RPG in the Synthetic Era universe.",
+    "next": "Jeremy reviews the story and title.",
+    "who": "Synthetic Era fans, action-RPG players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Dojo Arcade kids' polish pass",
+    "what": "Quality pass on 12 kids' arcade games; nothing deployed until done.",
+    "status": "In progress",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Quality pass on 12 kids' arcade games.",
+    "next": "Finish the pass, then deploy all 12 together.",
+    "who": "Kids playing the Dojo Arcade",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Rivet Explains",
+    "what": "Calm kids' mini-doc series with a robot host. Episodes built: #1 Who Is Santa, Really?, #2 How Big Is Space?, #3 How Much Evidence Is Enough?, #4 Who Is the Tooth Fairy, Really? (built Dec 22, 8:31, plus a vertical short). #5 What Is Ramadan? (built Dec 22, 9:32, plus a 59 s vertical short on why Ramadan moves). #6 Why Is Our Universe Just Right? (built Dec 22, 9:42, plus a 46 s vertical short on why ice floats). #7 How Does Life Change Over Time? (built Dec 22, 9:14, plus a 55 s vertical short: all of life squeezed into one calendar year).",
+    "status": "#1–#7 built; #4–#7 not uploaded",
+    "tone": "live",
+    "updated": "2026-12-22",
+    "type": "Media",
+    "stage": "Built",
+    "line": "Calm kids' mini-doc series hosted by Rivet the robot.",
+    "next": "Jeremy's OK to upload episodes 4 (Tooth Fairy), 5 (Ramadan), 6 (Universe Just Right) and 7 (Life Changes Over Time).",
+    "who": "Kids 6–9",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Synthetic Era: Provision",
+    "what": "Drop-in PvE browser MMORPG, 8 classes.",
+    "status": "v0.1.1 · unlisted",
+    "tone": "build",
+    "updated": "2026-12-20",
+    "links": [
+      [
+        "Play",
+        "https://synthetic-era.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Drop-in PvE browser MMORPG, 8 classes.",
+    "next": "Jeremy plays it; title + trademark check before any sale.",
+    "who": "MMO players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Crownsunder",
+    "what": "Three-realm RvR browser MMO.",
+    "status": "v0.2 · unlisted",
+    "tone": "build",
+    "updated": "2026-12-20",
+    "links": [
+      [
+        "Play",
+        "https://crownsunder.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Three-realm RvR browser MMO.",
+    "next": "AI Browser Game Jam 6: Jeremy OKs page text, submit by Jan 3, 8 PM PT.",
+    "who": "Realm-vs-realm MMO fans",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Synthetic Era: Black Box",
+    "what": "Controller-first sci-fi horror.",
+    "status": "v0.1 · unlisted",
+    "tone": "build",
+    "updated": "2026-12-20",
+    "links": [
+      [
+        "Play",
+        "https://black-box.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Controller-first sci-fi horror.",
+    "next": "Test on Backbone + S26 Ultra; Jeremy reviews the story.",
+    "who": "Horror / action players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Synthetic Era: Behemoth Writ",
+    "what": "Co-op monster hunt, 1–4 players.",
+    "status": "v0.1 · unlisted",
+    "tone": "build",
+    "updated": "2026-12-20",
+    "links": [
+      [
+        "Play",
+        "https://se-behemoth-writ.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Co-op monster hunt for 1–4 players.",
+    "next": "First human playtest + balance pass.",
+    "who": "Co-op players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Warmeld",
+    "what": "Fivefront auto-battler; multiplayer draft on Spawn.",
+    "status": "Live unlisted · Spawn draft",
+    "tone": "build",
+    "updated": "2026-12-20",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/fivefront-clash/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Fivefront auto-battler; multiplayer version drafted on Spawn.",
+    "next": "Jeremy's OK to publish the Spawn draft.",
+    "who": "Strategy / auto-battler players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Fivefront: The Heartbreak War",
+    "what": "Story campaign for Fivefront.",
+    "status": "Live unlisted",
+    "tone": "build",
+    "updated": "2026-12-20",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/fivefront-campaign/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Story campaign for the Fivefront RTS.",
+    "next": "Jeremy's OK to list it on the arcade hub.",
+    "who": "RTS players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Heart Weather",
+    "what": "Feelings deck-builder for kids.",
+    "status": "Live unlisted · status unclear",
+    "tone": "unclear",
+    "updated": "2026-12-13",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/heart-weather/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Feelings deck-builder for kids.",
+    "next": "Confirm status with Jeremy.",
+    "who": "Kids learning about feelings",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Dojo Pet",
+    "what": "Ninja fitness pet that grows when you train.",
+    "status": "Status unclear",
+    "tone": "unclear",
+    "updated": "2026-12-07",
+    "links": [
+      [
+        "Open",
+        "https://dojo-pet.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Prototype",
+    "line": "Ninja fitness pet that grows when you train.",
+    "next": "Confirm status with Jeremy.",
+    "who": "People building a workout habit",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Pinboard Post (flyer business)",
+    "what": "Pro-looking flyers for small businesses, led by hiring: Now Hiring posters with a pay sticker, perks, Scan to Apply and a fair-hiring check, plus event flyers (date/price sticker, Scan for details) and sale flyers (the deal, Scan for the deal). 3 styles, 18 starters. Print free, mailed kits (coming soon), or in Lane County hand delivery ($59) and 10-board runs ($79). Local orders pay through Square; pairs with TextHired. Working name.",
+    "status": "Campaign live · 5 cold emails sent Dec 22 (Resend, follow-ups Dec 26/29) · 35 more staged in Smartlead 4904202 for Jan 26 · /promo commercial live · Square links for $59/$79",
+    "tone": "go",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Preview",
+        "https://dojo-flyers.dojostudios.workers.dev/"
+      ],
+      [
+        "Commercial",
+        "https://dojo-flyers.dojostudios.workers.dev/promo"
+      ]
+    ],
+    "type": "Business",
+    "stage": "Built",
+    "line": "Hiring, event and sale posters made in two minutes, then printed, mailed, or posted around Lane County.",
+    "next": "Watch replies (\"flyer\" = $59 lead). Social posts drafted, waiting on Jeremy. Still needed: name/domain, PostGrid for mailed kits (coming soon).",
+    "who": "Small businesses hiring or promoting an event or sale (Lane County first, mail nationwide)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Dojo Studios LLC",
+    "what": "The parent company behind every venture here.",
+    "status": "LLC active since Dec 17",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Business",
+    "stage": "Launched",
+    "line": "The parent company behind every venture here.",
+    "next": "D-U-N-S number pending (unlocks the organization Google Play account).",
+    "who": "Everything below",
+    "money": "Paying",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Shy & Co (client)",
+    "what": "Website, Bella line, Google Business Profile and keepsake-card demo for a doula + child-care agency.",
+    "status": "Live client",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Site",
+        "https://shycareco.com/"
+      ],
+      [
+        "Keepsake demo",
+        "https://keepsake-demo.dojostudios.workers.dev/shy/"
+      ]
+    ],
+    "type": "Client work",
+    "stage": "Launched",
+    "line": "Website, Bella line, Google Business Profile and keepsake-card demo for a doula + child-care agency.",
+    "next": "Owner verifies the Google profile; keepsake cards start in January.",
+    "who": "Shy & Co, LA + Orange County",
+    "money": "Paying",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Sacred Iris Birth (client)",
+    "what": "Website, Bella line, Google Business Profile and keepsake-card demo for a doula practice.",
+    "status": "Live client",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Site",
+        "https://sacredirisbirth.com/"
+      ],
+      [
+        "Keepsake demo",
+        "https://keepsake-demo.dojostudios.workers.dev/sacred-iris/"
+      ]
+    ],
+    "type": "Client work",
+    "stage": "Launched",
+    "line": "Website, Bella line, Google Business Profile and keepsake-card demo for a doula practice.",
+    "next": "Owner verifies the Google profile.",
+    "who": "Sacred Iris Birth, LA area",
+    "money": "Paying",
+    "board": false
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Demo sites for groomers",
+    "what": "Pre-built website previews for local shops with no website, pet groomers first.",
+    "status": "Approved · previews built locally",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Client work",
+    "stage": "Prototype",
+    "line": "Pre-built website previews for local shops with no website, pet groomers first.",
+    "next": "Jeremy reviews the 5 private groomer previews; nothing hosted or sent.",
+    "who": "Pet groomers with no website",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Synthetic Era: Humstrike",
+    "what": "AR spell duels for 2–4 phones. Dec 22: added the Jester (5th discipline; its shield rune is a happy face) and a gentle Kids mode; shipped as iOS build 5 (in review) and Play vc5 (testers).",
+    "status": "In App Review (build 5 with Jester + Kids) · Play closed test live",
+    "tone": "wait",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Web",
+        "https://humstrike.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "AR spell duels for 2–4 phones, now with the Jester and Kids mode.",
+    "next": "Apple review of 1.0 build 5 (auto-release on approval); Play production after 12 testers × 14 days.",
+    "who": "Friends and families playing together in a room",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Humbird: Learn to Read",
+    "what": "Phonics tutor app, 86 lessons.",
+    "status": "In App Review",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Web",
+        "https://humbird.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "Phonics tutor app, 86 lessons.",
+    "next": "Apple review; Jeremy sets the one-time unlock price.",
+    "who": "Kids 3–6 and their parents",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Lumina: Learning Journal",
+    "what": "Reggio-style learning journal for parents.",
+    "status": "In App Review",
+    "tone": "wait",
+    "updated": "2026-12-19",
+    "links": [
+      [
+        "Web",
+        "https://lumina.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "Reggio-style learning journal for parents.",
+    "next": "Apple review; Play closed test.",
+    "who": "Parents documenting their kids' learning",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Guildhall: Family Money",
+    "what": "Kids' money app: chores, wages and small enterprises.",
+    "status": "In App Review",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Web",
+        "https://guildhall.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "Kids' money app: chores, wages and small enterprises.",
+    "next": "Apple review (manual launch day); Play closed test.",
+    "who": "Families with kids 5–12",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Montessori Map: Costs & Aid",
+    "what": "Montessori costs and aid, state by state.",
+    "status": "In App Review",
+    "tone": "wait",
+    "updated": "2026-12-15",
+    "links": [
+      [
+        "Web",
+        "https://montessorimap.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "Montessori costs and aid, state by state.",
+    "next": "Apple review (auto-release).",
+    "who": "Parents comparing Montessori options",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Fernpage: Homeschool Planner",
+    "what": "Homeschool day planner and records.",
+    "status": "In App Review",
+    "tone": "wait",
+    "updated": "2026-12-15",
+    "links": [
+      [
+        "Web",
+        "https://fernpage.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "Homeschool day planner and records.",
+    "next": "Apple review; Play closed test.",
+    "who": "Homeschool families",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Fuel Bars",
+    "what": "Kids' (3 to 5) Grow/Go/Glow food-groups app with Sparky the dragon. 1.2 adds family goals (picky eater, trying new foods, packing a lunchbox, family dinner), a lunchbox builder, Table time (talk questions + helper jobs), describing words for new foods, and Sparky growing up through six looks. Free, no ads, no data, offline. 4 App Store custom product pages go live automatically once 1.2 is approved; 4 Play custom listings in Google review.",
+    "status": "1.2 Waiting for App Review (auto-release) · Play 1.2 internal live, closed test in review",
+    "tone": "wait",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Gumroad",
+        "https://dojostudios.gumroad.com/l/fuelbars"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "Free kids' food-groups app where Sparky the dragon grows up as kids explore food.",
+    "next": "Apple review of 1.2, then custom product pages publish on their own; Play production after 12 testers x 14 days.",
+    "who": "Kids 3 to 5 and their parents",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Clackstorm: Keyboard Panic",
+    "what": "Keycap arcade game: tap the glowing keys before they burn out.",
+    "status": "In App Review",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Web",
+        "https://clackstorm.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Keycap arcade game: tap the glowing keys before they burn out.",
+    "next": "Apple review; BIG Festival judging.",
+    "who": "Arcade players, kids learning to spell",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Synthetic Era: City of Masks",
+    "what": "Synthemancy RPG.",
+    "status": "In App Review",
+    "tone": "wait",
+    "updated": "2026-12-16",
+    "links": [
+      [
+        "Web",
+        "https://cityofmasks.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Synthemancy RPG.",
+    "next": "Apple review; Play closed test.",
+    "who": "RPG players, Synthetic Era fans",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Hither: Trip Planner",
+    "what": "Trip planner with a free Hajj/Ramadan guide.",
+    "status": "In App Review",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Web",
+        "https://hither.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "Trip planner with a free Hajj/Ramadan guide.",
+    "next": "Apple review (free 1.0); Play closed test.",
+    "who": "Travelers, Muslim travelers",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Larkpost: Send a Postcard",
+    "what": "Photo postcards with original stamps, sent as a link. Custom business stamp packs built (logo or initials stamps, /p/CODE, admin /admin/packs).",
+    "status": "In App Review (iOS 1.0 build 2) · Play closed test · Custom stamps built Dec 22 (web 1.0.1 live; native 1.0.1 after approval) · B2B cold campaign \"founding businesses\": 5 first emails sent Dec 22 via Resend (Batch A: Autumn Wells/Triple Oaks Realty, Flowers & Thyme, Heather Mills Photography, Larissa Mayfield/Real Broker, LaVelle Vineyards), 0 replies; follow-ups day-3 Mon Dec 28 + day-7 Wed Dec 30, 9 AM PT. Batch B: 37 leads scheduled in Smartlead 4900703 (Active, starts Thu Jan 14, Mon–Fri 8–4 PT, 15 new/day). All 42 sample cards now carry each business's own stamp.",
+    "tone": "live",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Web",
+        "https://larkpost.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "Photo postcards with original stamps, sent as a link; custom stamps for businesses.",
+    "next": "Apple review; Play closed test; Batch A follow-ups Dec 28/30; Smartlead Batch B from Jan 14; native 1.0.1 (custom stamps) after approval.",
+    "who": "Anyone sending a note to someone special; local businesses (realtors, florists, photographers, wineries, boutiques)",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Glimmerpane: Block Puzzle",
+    "what": "Stained-glass block puzzle.",
+    "status": "Resubmitted to App Review",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Web",
+        "https://glimmerpane.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Stained-glass block puzzle.",
+    "next": "Apple review (auto-release); one $2.99 Supporter purchase.",
+    "who": "Puzzle players",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Prismwick: Light Sort Puzzle",
+    "what": "Light-sort puzzle, 160 levels.",
+    "status": "Resubmitted to App Review",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Web",
+        "https://prismwick.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Light-sort puzzle, 160 levels.",
+    "next": "Apple review (auto-release); one $2.99 Supporter purchase.",
+    "who": "Puzzle players",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Cloudbelt: Weather Puzzle",
+    "what": "Conveyor colour puzzle where your real sky is the level.",
+    "status": "Resubmitted to App Review",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Web",
+        "https://cloudbelt.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Conveyor colour puzzle where your real sky is the level.",
+    "next": "Apple review (auto-release); Jeremy adds bank + tax in Play payments.",
+    "who": "Puzzle players",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Kill Clock: Nurse Mastery",
+    "what": "Duolingo-style nursing quiz app.",
+    "status": "TestFlight · held for Apple agreement",
+    "tone": "wait",
+    "updated": "2026-12-16",
+    "links": [
+      [
+        "Web",
+        "https://pulse-quest.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "Duolingo-style nursing quiz app.",
+    "next": "Jeremy signs Apple's Paid Apps Agreement, then submit.",
+    "who": "Nursing students",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Yawn Radar: Baby Nap Predictor",
+    "what": "Nap predictor for kids 0–3.",
+    "status": "Held for Apple agreement",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Web",
+        "https://yawnradar.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "Nap predictor for kids 0–3.",
+    "next": "Jeremy signs Apple's Paid Apps Agreement; sets the unlock price.",
+    "who": "Parents of babies and toddlers",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Legendary: Your Life Stats",
+    "what": "JRPG stat sheet of where you rank in the world.",
+    "status": "TestFlight · held for Apple agreement",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Web",
+        "https://legendary.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Built",
+    "line": "JRPG stat sheet of where you rank in the world.",
+    "next": "Jeremy signs Apple's Paid Apps Agreement, then submit.",
+    "who": "Anyone curious how they stack up",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Alderwise: Life Skills 3–18",
+    "what": "Life-skills path for parents, ages 3–18.",
+    "status": "Listing staged · no build yet",
+    "tone": "build",
+    "updated": "2026-12-17",
+    "links": [
+      [
+        "Web",
+        "https://alderwise.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Prototype",
+    "line": "Life-skills path for parents, ages 3–18.",
+    "next": "GitHub Actions billing, Apple agreement and pricing OK before a build.",
+    "who": "Parents raising capable kids",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Real or Fake? (phone app)",
+    "what": "Daily AI-vs-real photo quiz app.",
+    "status": "In progress",
+    "tone": "build",
+    "updated": "2026-12-08",
+    "links": [],
+    "type": "App",
+    "stage": "Prototype",
+    "line": "Daily AI-vs-real photo quiz app.",
+    "next": "Store setup when Jeremy wants it.",
+    "who": "Anyone sharpening their AI-image eye",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Lanternhold: GM Soundboard",
+    "what": "Dark-fantasy tabletop soundboard (PWA) with Dungeon Guides: short adventures that play their own sound.",
+    "status": "v4 preview live (unlisted)",
+    "tone": "build",
+    "updated": "2026-12-22",
+    "links": [
+      [
+        "Preview",
+        "https://lanternhold.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Prototype",
+    "line": "Dark-fantasy tabletop soundboard (PWA) with Dungeon Guides: short adventures that play their own sound.",
+    "next": "Jeremy sets the one-time price and Gumroad product; Forest + Binding beds after Jan 17.",
+    "who": "Tabletop game masters",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Fivefront",
+    "what": "Browser RTS with five factions.",
+    "status": "Live unlisted",
+    "tone": "build",
+    "updated": "2026-12-19",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/fivefront/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Browser RTS with five factions.",
+    "next": "Hub listing OK.",
+    "who": "RTS players",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Supper Spelunkers",
+    "what": "Kids' dungeon-cooking game that builds flavor sense. Dec 19 update: five cuisine worlds (Louisiana Bayou, Mexican Market, Japanese Lantern Garden, Indian Spice, Mediterranean) plus game-wide precision controls. Listed on the Dojo Arcade.",
+    "status": "Live on the Dojo Arcade · 5 cuisine worlds + precision controls (live Dec 19)",
+    "tone": "live",
+    "updated": "2026-12-23",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/supper-spelunkers/"
+      ],
+      [
+        "Arcade",
+        "https://dojo-games.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Kids' dungeon-cooking game: five cuisine worlds that build flavor sense.",
+    "next": "Paid App Store version next.",
+    "who": "Preschool kids",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Fang & Foxglove",
+    "what": "Kids' game: poison vs venom in plants and animals.",
+    "status": "Live on the arcade",
+    "tone": "wait",
+    "updated": "2026-12-20",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/fang-and-foxglove/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Kids' game: poison vs venom in plants and animals.",
+    "next": "Real-device check; hub listing OK.",
+    "who": "Kids 6+ (Expert mode for older)",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Pip's Pencil",
+    "what": "S Pen physics-drawing puzzle.",
+    "status": "Live on the arcade",
+    "tone": "live",
+    "updated": "2026-12-10",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/pips-pencil/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "S Pen physics-drawing puzzle.",
+    "next": "No next step set.",
+    "who": "Young kids with an S Pen",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Qalam",
+    "what": "S Pen game that teaches beginners to write Arabic letters.",
+    "status": "Live unlisted",
+    "tone": "wait",
+    "updated": "2026-12-14",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/qalam/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "S Pen game that teaches beginners to write Arabic letters.",
+    "next": "No next step set.",
+    "who": "Beginners learning Arabic script",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Dojo Arcade",
+    "what": "The Dojo Studios web arcade: 66 games on one hub (Dec 23), now a console-style UI (shelves carousel, gamepad, search, colour schemes).",
+    "status": "66 games · Boomworks + Native or Invader listed Dec 23",
+    "tone": "live",
+    "updated": "2026-12-23",
+    "links": [
+      [
+        "Open",
+        "https://dojo-games.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "The Dojo Studios web arcade: 66 games on one hub.",
+    "next": "Keep adding finished games.",
+    "who": "Families and players",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Wellspite: Duel of the Five Essences",
+    "what": "Dark-fantasy deck-building auto-battler.",
+    "status": "Missed jam deadline",
+    "tone": "unclear",
+    "updated": "2026-12-18",
+    "links": [],
+    "type": "Game",
+    "stage": "Paused",
+    "line": "Dark-fantasy deck-building auto-battler.",
+    "next": "Missed the Dec 18 jam deadline; no next step.",
+    "who": "Deck-builder fans",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Pip's Peek app",
+    "what": "Kids' counting app.",
+    "status": "Shelved",
+    "tone": "unclear",
+    "updated": "2026-12-08",
+    "links": [],
+    "type": "App",
+    "stage": "Paused",
+    "line": "Kids' counting app.",
+    "next": "Shelved: screens don't teach counting well.",
+    "who": "Young kids",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Pip's Peek! (YouTube)",
+    "what": "Preschool explainer videos on YouTube (96 episodes made).",
+    "status": "Public on @PipsPeekKids",
+    "tone": "live",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Channel",
+        "https://www.youtube.com/@PipsPeekKids"
+      ]
+    ],
+    "type": "Media",
+    "stage": "Launched",
+    "line": "Preschool explainer videos on YouTube (96 episodes made).",
+    "next": "Big Peek #11 “Who Is Santa, Really?” waits on Jeremy's OK to post.",
+    "who": "Preschoolers and parents",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "The Synthetic Era books",
+    "what": "The Synthetic Era (media literacy) and The River Where He Stood, on Gumroad.",
+    "status": "On sale · Gumroad",
+    "tone": "live",
+    "updated": "2026-12-08",
+    "links": [
+      [
+        "Store",
+        "https://dojostudios.gumroad.com/"
+      ]
+    ],
+    "type": "Media",
+    "stage": "Launched",
+    "line": "The Synthetic Era (media literacy) and The River Where He Stood, on Gumroad.",
+    "next": "School campaign scheduled in Smartlead (first send Jan 18, 2027; see Books for schools email campaign).",
+    "who": "Readers, teachers and schools",
+    "money": "Not tracked",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Collectible cards & Weekly Drops",
+    "what": "$4.20 Synthetic Era collectible cards, one drop each Friday, scored with Jeremy's songs.",
+    "status": "Live · Square tip links",
+    "tone": "live",
+    "updated": "2026-12-18",
+    "links": [],
+    "type": "Business",
+    "stage": "Launched",
+    "line": "$4.20 Synthetic Era collectible cards, one drop each Friday, scored with Jeremy's songs.",
+    "next": "Jeremy picks the next drop.",
+    "who": "Fans and supporters",
+    "money": "Not tracked",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Collectible invoices",
+    "what": "Keepsake-style invoices with a Pay button.",
+    "status": "Folded into Websites",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Service",
+    "stage": "Built",
+    "line": "Keepsake-style invoices with a Pay button.",
+    "next": "Now one line in the website offer.",
+    "who": "Website and Bella clients",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Dojo Studios merch",
+    "what": "Dojo Studios merchandise storefront on TeePublic. TeePublic pays out via PayPal or Payoneer; routing payouts to X Money requires Jeremy to link his payout account directly.",
+    "status": "TeePublic storefront active · payout routing to X Money pending manual PayPal/bank link",
+    "tone": "wait",
+    "updated": "2026-12-24",
+    "links": [],
+    "type": "Business",
+    "stage": "Built",
+    "line": "Dojo Studios merchandise on TeePublic (pays out via PayPal or Payoneer).",
+    "next": "Confirm payout destination and publish next merch drops.",
+    "who": "Dojo Studios fans",
+    "money": "Not tracked",
+    "board": false
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Missed Call Audit",
+    "what": "Missed-call audit kit built with trades prospect lists on file; live Bella demo line 541-833-0643 is active. Non-trades outreach is running separately through the Sellbird pilot.",
+    "status": "Kit built · trades prospect lists on file · non-trades pilot running separately via Sellbird",
+    "tone": "live",
+    "updated": "2026-12-24",
+    "links": [],
+    "type": "Service",
+    "stage": "Built",
+    "line": "Missed-call audit kit and trades prospect outreach workflow for Bella AI receptionist demos (541-833-0643).",
+    "next": "Decide when to resume trades outreach alongside the non-trades Sellbird pilot.",
+    "who": "Local trades & service businesses",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Dojo Reels",
+    "what": "Short-form video shoots for local shops.",
+    "status": "Dropped from site",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Service",
+    "stage": "Paused",
+    "line": "Short-form video shoots for local shops.",
+    "next": "Jeremy called it a dead end (Dec 21); removed from the site.",
+    "who": "Local shops",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Dead Echoes One-Shot Box",
+    "what": "TTRPG one-shot boxes: adventure + comic prologue + soundtrack.",
+    "status": "Status unclear",
+    "tone": "build",
+    "updated": "2026-11-17",
+    "links": [],
+    "type": "Media",
+    "stage": "Prototype",
+    "line": "TTRPG one-shot boxes: adventure + comic prologue + soundtrack.",
+    "next": "Confirm status with Jeremy (box #1 built, not listed).",
+    "who": "Tabletop game masters",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "The Unoriginal (game)",
+    "what": "Rhythm-survivor browser game in THE UNORIGINAL world.",
+    "status": "Status unclear",
+    "tone": "build",
+    "updated": "2026-11-05",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/the-unoriginal/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Rhythm-survivor browser game in THE UNORIGINAL world.",
+    "next": "Confirm status with Jeremy.",
+    "who": "Browser-game players",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Smaller Scholars",
+    "what": "Montessori-inspired home learning community in Veneta.",
+    "status": "Status unclear",
+    "tone": "build",
+    "updated": "2026-12-07",
+    "links": [],
+    "type": "Business",
+    "stage": "Prototype",
+    "line": "Montessori-inspired home learning community in Veneta.",
+    "next": "Confirm status with Jeremy.",
+    "who": "Families in Veneta, toddler through elementary",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Solo Bella with booking",
+    "what": "Bella that also books appointments, for one-person businesses.",
+    "status": "Approved test offer",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Service",
+    "stage": "Idea",
+    "line": "Bella that also books appointments, for one-person businesses.",
+    "next": "Pilot with up to 3 groomers (test prices approved).",
+    "who": "Solo operators",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Website add-on menu",
+    "what": "Chat agent, social posts, site care and text-to-update add-ons for client sites.",
+    "status": "Approved test offers",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Service",
+    "stage": "Idea",
+    "line": "Chat agent, social posts, site care and text-to-update add-ons for client sites.",
+    "next": "Test prices approved; not on the site yet.",
+    "who": "Website clients",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Custom bot teams",
+    "what": "Custom AI bot crews set up and run for a business.",
+    "status": "Approved test offer",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Service",
+    "stage": "Idea",
+    "line": "Custom AI bot crews set up and run for a business.",
+    "next": "Test prices approved; no client yet.",
+    "who": "Small businesses wanting automation",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "ChatGPT Business Hub setup",
+    "what": "Set up a business in ChatGPT's hub + a mentions report.",
+    "status": "Chosen · prices not approved",
+    "tone": "unclear",
+    "updated": "2026-12-13",
+    "links": [],
+    "type": "Service",
+    "stage": "Idea",
+    "line": "Set up a business in ChatGPT's hub + a mentions report.",
+    "next": "Prices proposed, not approved.",
+    "who": "Local businesses",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Bella Inbox",
+    "what": "Bella for missed Facebook/Instagram messages.",
+    "status": "Idea · picked Nov 16",
+    "tone": "unclear",
+    "updated": "2026-11-16",
+    "links": [],
+    "type": "Service",
+    "stage": "Idea",
+    "line": "Bella for missed Facebook/Instagram messages.",
+    "next": "Not revisited since November.",
+    "who": "Shops with busy social inboxes",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Bella for personal phones",
+    "what": "Missed calls on a personal cell go to Bella ($39/mo set).",
+    "status": "Idea · priced Nov 18",
+    "tone": "unclear",
+    "updated": "2026-11-18",
+    "links": [],
+    "type": "Service",
+    "stage": "Idea",
+    "line": "Missed calls on a personal cell go to Bella ($39/mo set).",
+    "next": "Not revisited since November.",
+    "who": "Busy individuals",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "New Biz Wire",
+    "what": "Weekly digest of new Lane County business filings.",
+    "status": "Idea · picked Nov 16",
+    "tone": "unclear",
+    "updated": "2026-11-17",
+    "links": [],
+    "type": "Business",
+    "stage": "Idea",
+    "line": "Weekly digest of new Lane County business filings.",
+    "next": "Not revisited since November.",
+    "who": "Vendors who sell to new businesses",
+    "money": "No revenue",
+    "board": false
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Veneta Shop Kit",
+    "what": "One-day setup of a shop's Google profile, Facebook page and photos.",
+    "status": "Idea · picked Nov 16",
+    "tone": "unclear",
+    "updated": "2026-11-16",
+    "links": [],
+    "type": "Service",
+    "stage": "Idea",
+    "line": "One-day setup of a shop's Google profile, Facebook page and photos.",
+    "next": "Not revisited since November.",
+    "who": "Local shops in Veneta",
+    "money": "No revenue",
+    "board": false
   },
   {
     "name": "VERSEBREAKER",
     "type": "Game",
-    "lane": "Prototype",
-    "status": "Steam build pass 4 + Cypher Mode built Dec 23; awaiting GPU 60 fps check, Playtest QA and Jeremy's OK for the Steam fee",
-    "line": "Rhythm boss-rush game for Steam, with 1-4 player local Cypher Mode.",
-    "next": "Final camera/reticle pass, music pick, Playtest QA.",
-    "updated": "2026-12-23"
+    "lane": "prototype",
+    "stage": "Prototype",
+    "kind": "game",
+    "tone": "build",
+    "status": "Pass 5 built · Playtest QA next (aimed at Steam)",
+    "line": "Rhythm action game with Story mode, 1–4P Cypher mode, 7 tracks, and a 60.5s trailer, built for a Steam release.",
+    "what": "Pass 5 complete: Story mode, 1–4P Cypher mode, 7 ElevenLabs + in-house Conductor tracks (-14 LUFS), 60.5s Steam trailer, and capsules. Exempt from minimal-token rule for maximum-effort Steam release.",
+    "next": "Complete independent AAA Playtest QA and hardware 60 fps verification before Steam fee approval.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Steam rhythm-action players",
+    "money": "No revenue"
   },
   {
-    "name": "Warmeld",
+    "name": "NULL WITNESS",
     "type": "Game",
-    "lane": "Prototype",
-    "status": "Live unlisted · Spawn draft",
-    "line": "Fivefront auto-battler; multiplayer version drafted on Spawn.",
-    "next": "Jeremy's OK to publish the Spawn draft.",
-    "updated": "2026-12-20"
+    "lane": "built",
+    "stage": "Built",
+    "kind": "game",
+    "tone": "live",
+    "status": "Web build & 3.94 MB itch.io package ready ($4.99) · Playtest QA next",
+    "line": "Hacking roguelike deckbuilder playable in browser with 3 acts, offline save, and Bella support link, priced at $4.99 one-time on itch.io.",
+    "what": "HTML5/Canvas 2D hacking roguelike deckbuilder (3 acts, 118 ms load, 0 console errors in builder QA, offline save, Bella support link). 3.94 MB itch.io web zip and unlisted preview ready.",
+    "next": "Finish independent Playtest QA, then publish to itch.io at $4.99.",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Preview",
+        "https://trace-lattice-k4m9.vercel.app/"
+      ]
+    ],
+    "who": "itch.io roguelike deckbuilder players",
+    "money": "No revenue"
   },
   {
-    "name": "Wellspite: Duel of the Five Essences",
+    "name": "KITH RUNNER",
     "type": "Game",
-    "lane": "Prototype",
-    "status": "Missed jam deadline",
-    "line": "Dark-fantasy deck-building auto-battler.",
-    "next": "Missed the Dec 18 jam deadline; no next step.",
-    "updated": "2026-12-18"
+    "lane": "prototype",
+    "stage": "Prototype",
+    "kind": "game",
+    "tone": "build",
+    "status": "Pitch v2 written Dec 24 · canon check next ($3.99 target)",
+    "line": "Eyes-free branching audio adventure set in Carillon from The Synthetic Era for walks and runs, planned at $3.99.",
+    "what": "Pitch v2 complete in /workspace/games/hollowrun/PITCH.md. Set in the kith world of Bright Company and Shoulder Light; branching audio chase controlled with one tap or one word.",
+    "next": "Complete Manuscript canon check before locking scripts and building audio prototype.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Runners, walkers, and audio-adventure fans",
+    "money": "No revenue"
   },
   {
-    "name": "Winter Overflow Test",
-    "type": "Service",
-    "lane": "Prototype",
-    "status": "status unverified",
-    "line": "Local lead pages answered by Bella (gutter cleaning live).",
-    "next": "Confirm status with Jeremy.",
-    "updated": "2026-12-03"
+    "name": "Clutterkeep",
+    "type": "Game",
+    "lane": "built",
+    "stage": "Built",
+    "kind": "game",
+    "tone": "wait",
+    "status": "Local build verified (6/6 gate, 3/3 playtest) · Vercel upload paused at 15/60 assets ($3.99)",
+    "line": "Turn-based tabletop tactics game where everyday household clutter wakes up as units, priced at $3.99 one-time.",
+    "what": "Tabletop tactics game (1P vs AI or 2P local pass-and-play) verified locally (6/6 gate PASS, 3/3 playtest PASS). Unlisted Vercel project created; 15/60 assets uploaded before timeout.",
+    "next": "Finish uploading remaining 45 assets to Vercel preview and prep itch.io $3.99 listing.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Tactics and tabletop game players",
+    "money": "No revenue"
   },
   {
-    "name": "Bella Client App",
+    "name": "Vesper Glide",
+    "type": "Game",
+    "lane": "prototype",
+    "stage": "Prototype",
+    "kind": "game",
+    "tone": "unclear",
+    "status": "status unverified · workspace folder and shots present",
+    "line": "Dojo Studios game project with visual captures on file in /workspace/games/vesper-glide.",
+    "what": "Workspace folder /workspace/games/vesper-glide/ with shots/ present; current build and release status unverified.",
+    "next": "Audit playable build and confirm release target.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Dojo Studios game players",
+    "money": "No revenue"
+  },
+  {
+    "name": "Bot Guilds Portrait Pack",
+    "type": "Media",
+    "lane": "built",
+    "stage": "Built",
+    "kind": "biz",
+    "tone": "unclear",
+    "status": "Pack staged in /workspace/games/_store/bot-guilds-pack · $1 itch.io target (status unverified)",
+    "line": "Collectible portrait pack in the Bot Guilds visual style staged for $1 one-time sale on itch.io.",
+    "what": "Bot Guilds Portrait Pack staged under /workspace/games/_store/bot-guilds-pack for $1 one-time sale on itch.io; live storefront status unverified.",
+    "next": "Verify final itch.io listing status and publish.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "itch.io creators and bot builders",
+    "money": "No revenue"
+  },
+  {
+    "name": "Plateprint",
     "type": "App",
-    "lane": "Ideas",
-    "status": "Idea · mockup next",
-    "line": "Phone app for Bella clients: call log, summaries, call back.",
-    "next": "Clickable mockup.",
-    "updated": "2026-12-08"
+    "lane": "prototype",
+    "stage": "Prototype",
+    "kind": "biz",
+    "tone": "build",
+    "status": "Build brief written · offline-first Expo/React Native meal macro estimator",
+    "line": "One-time-purchase mobile app that estimates meal calories and macros on-device from a photo with bundled USDA data.",
+    "what": "Cross-platform Expo/React Native app (com.dojostudios.plateprint) designed for on-device meal recognition, bundled USDA FoodData Central nutrients, fast portion slider, and zero subscriptions or ads.",
+    "next": "Complete Expo build, on-device model integration, and store readiness check.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Mobile users tracking meal macros",
+    "money": "No revenue"
   },
   {
-    "name": "Bella for personal phones",
+    "name": "Dojo Browser",
+    "type": "App",
+    "lane": "built",
+    "stage": "Built",
+    "kind": "biz",
+    "tone": "live",
+    "status": "Release APK and demo video built in /workspace/apps/dojo-browser",
+    "line": "Custom Android browser built by Dojo Studios with release APK and demo capture ready.",
+    "what": "Release APK (dojo_browser_release.apk) and demo capture (dojo_browser_demo.mp4) built in /workspace/apps/dojo-browser.",
+    "next": "Confirm distribution channel and Play Store submission plan.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Android users",
+    "money": "No revenue"
+  },
+  {
+    "name": "Fuel Bars Prime",
+    "type": "App",
+    "lane": "built",
+    "stage": "Built",
+    "kind": "biz",
+    "tone": "wait",
+    "status": "Release AAB/APK and store listing built (com.dojostudios.fuelbarsprime) · submission status unverified",
+    "line": "One-time-purchase fitness, stretching, fuel, and fasting-window tracker with all data kept on-device.",
+    "what": "Android release AAB and APK plus store listing, privacy page, and Maestro tests built in /workspace/apps/fuel-bars-prime. One-time purchase, no ads or subscriptions.",
+    "next": "Verify store submission status and publish after final review.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Mobile fitness and fasting-window users",
+    "money": "No revenue"
+  },
+  {
+    "name": "Oregon Permit Practice",
+    "type": "App",
+    "lane": "prototype",
+    "stage": "Prototype",
+    "kind": "biz",
+    "tone": "unclear",
+    "status": "status unverified",
+    "line": "Oregon driver permit practice app in the Dojo Studios mobile app portfolio.",
+    "what": "Oregon Permit Practice mobile app effort; current build path and store submission status unverified in workspace files.",
+    "next": "Verify current build location and store readiness.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Oregon learner-permit test takers",
+    "money": "No revenue"
+  },
+  {
+    "name": "Bright Company",
+    "type": "Media",
+    "lane": "built",
+    "stage": "Built",
+    "kind": "biz",
+    "tone": "live",
+    "status": "Live on Gumroad ($4.99) · KDP wide upload & Whop handoff prepared (Kindle $2.99 / Paperback $9.99)",
+    "line": "The Synthetic Era companion novel (169 pp reading PDF) published wide with no KDP Select lock-in.",
+    "what": "Completed novel in The Synthetic Era (169 pp full-bleed cover reading PDF, bookmarks and metadata verified). Live on Gumroad at $4.99; KDP wide ($2.99 Kindle / $9.99 paperback) and Whop handoffs prepared.",
+    "next": "Confirm KDP Expanded Distribution and Whop listing live status.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Sci-fi and Synthetic Era readers",
+    "money": "Not tracked"
+  },
+  {
+    "name": "Shoulder Light",
+    "type": "Media",
+    "lane": "built",
+    "stage": "Built",
+    "kind": "biz",
+    "tone": "live",
+    "status": "Live on Gumroad ($4.99) · KDP wide upload & Whop handoff prepared (Kindle $2.99 / Paperback $9.99)",
+    "line": "The Synthetic Era companion novel (150 pp reading PDF) set in the kith world of Carillon, published wide.",
+    "what": "Completed novel in The Synthetic Era (150 pp full-bleed cover reading PDF) establishing Carillon and kith canon. Live on Gumroad at $4.99; KDP wide ($2.99 Kindle / $9.99 paperback) and Whop handoffs prepared.",
+    "next": "Confirm KDP Expanded Distribution and Whop listing live status.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Sci-fi and Synthetic Era readers",
+    "money": "Not tracked"
+  },
+  {
+    "name": "Two Cent Philosophy",
+    "type": "Media",
+    "lane": "built",
+    "stage": "Built",
+    "kind": "biz",
+    "tone": "unclear",
+    "status": "Book workspace active · publication status unverified",
+    "line": "Dojo Studios philosophy book and companion Two Cent journal workstream.",
+    "what": "Active book project in /workspace/books/two-cent-philosophy alongside the Two Cent journal app; storefront live status unverified.",
+    "next": "Verify final manuscript polish and store upload status.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Philosophy and practical-thinking readers",
+    "money": "Not tracked"
+  },
+  {
+    "name": "Sellbird Outreach Pilot",
     "type": "Service",
-    "lane": "Ideas",
-    "status": "Idea · priced Nov 18",
-    "line": "Missed calls on a personal cell go to Bella ($39/mo set).",
-    "next": "Not revisited since November.",
-    "updated": "2026-11-18"
+    "lane": "prototype",
+    "stage": "Prototype",
+    "kind": "biz",
+    "tone": "build",
+    "status": "Domain trydojoreceptionist.com bought Dec 24 ($11.17) · 16 Oregon non-trades drafts ready · 0 sent",
+    "line": "Cold email outreach pilot built on TextHired's framework using Sellbird 0.5.0 to pitch Bella to non-trades Oregon small businesses.",
+    "what": "Sellbird 0.5.0 running locally on the box; 16 Oregon non-trades targets (dental, vet, salon, optical, PT, tax) ranked with 16 CAN-SPAM drafts. Outreach domain trydojoreceptionist.com bought Dec 24 ($11.17); 0 sent, 0 replies, 0 booked pending mailbox setup, Reoon verification, and 2–4 week warmup.",
+    "next": "Verify Cloudflare registrant email, connect Spacemail Pro mailbox, run Reoon checks and 2–4 week warmup before sending.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Oregon non-trades small businesses",
+    "money": "No revenue"
   },
   {
-    "name": "Bella Inbox",
+    "name": "Book Reader List Email",
+    "type": "Media",
+    "lane": "prototype",
+    "stage": "Prototype",
+    "kind": "biz",
+    "tone": "unclear",
+    "status": "status unverified",
+    "line": "Email reader list effort for Dojo Studios books and The Synthetic Era releases.",
+    "what": "Dedicated reader email list workstream for Dojo Studios books; current subscriber count and active provider status unverified in workspace files.",
+    "next": "Confirm signup funnel, sender setup, and welcome sequence.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Dojo Studios book readers",
+    "money": "No revenue"
+  },
+  {
+    "name": "Spacemail Bot Inbox Plan",
     "type": "Service",
-    "lane": "Ideas",
-    "status": "Idea · picked Nov 16",
-    "line": "Bella for missed Facebook/Instagram messages.",
-    "next": "Not revisited since November.",
-    "updated": "2026-11-16"
+    "lane": "prototype",
+    "stage": "Prototype",
+    "kind": "biz",
+    "tone": "wait",
+    "status": "Spacemail Pro selected ($18.88 / 2 yr) · awaiting Spaceship username to provision",
+    "line": "Dedicated low-cost outreach and bot mailbox setup on Spacemail Pro to isolate sending reputation from main domains.",
+    "what": "Spacemail Pro ($18.88 per 2 years, 1 mailbox) selected for trydojoreceptionist.com outreach and bot inbox separation so main domains (jeremytheaiguy.com, dojoreceptionist.com) stay protected.",
+    "next": "Complete Spaceship checkout and DNS records (SPF, DKIM, DMARC) for trydojoreceptionist.com.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "AI Guy Ops & Dojo Studios outreach",
+    "money": "No revenue"
   },
   {
-    "name": "ChatGPT Business Hub setup",
-    "type": "Service",
-    "lane": "Ideas",
-    "status": "Chosen · prices not approved",
-    "line": "Set up a business in ChatGPT's hub + a mentions report.",
-    "next": "Prices proposed, not approved.",
-    "updated": "2026-12-13"
+    "name": "Genesis No. 002 Card",
+    "type": "Media",
+    "lane": "built",
+    "stage": "Built",
+    "kind": "biz",
+    "tone": "live",
+    "status": "Live public page · X preview tags and mobile Claim CTA shipped Dec 24",
+    "line": "Interactive public collectible promo card with music, flip animation, Bella line, and Grok Bot referral CTA.",
+    "what": "Public interactive card at zcloud8891.github.io/genesis-card/ with Web Audio music, flip animation, Easter eggs, top-pinned Claim CTA, X preview card tags, and Bella's line (541-833-0643).",
+    "next": "Verify iPhone vs Galaxy X in-app browser parity and share on X.",
+    "updated": "2026-12-24",
+    "links": [
+      [
+        "Genesis No. 002",
+        "https://zcloud8891.github.io/genesis-card/"
+      ]
+    ],
+    "who": "X audience & Grok Bot referrals",
+    "money": "No revenue"
   },
   {
-    "name": "Custom bot teams",
-    "type": "Service",
-    "lane": "Ideas",
-    "status": "Approved test offer",
-    "line": "Custom AI bot crews set up and run for a business.",
-    "next": "Test prices approved; no client yet.",
-    "updated": "2026-12-21"
+    "name": "Dead Echoes Podcast",
+    "type": "Media",
+    "lane": "prototype",
+    "stage": "Prototype",
+    "kind": "biz",
+    "tone": "unclear",
+    "status": "status unverified",
+    "line": "Dojo Studios audio podcast project alongside the Dead Echoes One-Shot Box.",
+    "what": "Dead Echoes podcast workstream; episode count and hosting feed status unverified in workspace files.",
+    "next": "Confirm episode pipeline and distribution feed.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Podcast listeners",
+    "money": "No revenue"
   },
   {
-    "name": "Grand Opening Kit",
-    "type": "Service",
-    "lane": "Ideas",
-    "status": "Idea · not started",
-    "line": "Print + mail + QR kit for newly opened businesses.",
-    "next": "Not started.",
-    "updated": "2026-12-21"
+    "name": "Dojo Radio (Twitch Stream)",
+    "type": "Media",
+    "lane": "prototype",
+    "stage": "Prototype",
+    "kind": "biz",
+    "tone": "unclear",
+    "status": "status unverified",
+    "line": "Dojo Studios live Twitch radio stream effort.",
+    "what": "Dojo Radio Twitch stream effort; current channel setup and stream schedule status unverified in workspace files.",
+    "next": "Confirm stream schedule, audio source, and channel status.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Twitch listeners & Dojo Studios community",
+    "money": "No revenue"
   },
   {
-    "name": "New Biz Wire",
+    "name": "Dojo Markets & Kalshi Crew",
     "type": "Business",
-    "lane": "Ideas",
-    "status": "Idea · picked Nov 16",
-    "line": "Weekly digest of new Lane County business filings.",
-    "next": "Not revisited since November.",
-    "updated": "2026-11-17"
-  },
-  {
-    "name": "Solo Bella with booking",
-    "type": "Service",
-    "lane": "Ideas",
-    "status": "Approved test offer",
-    "line": "Bella that also books appointments, for one-person businesses.",
-    "next": "Pilot with up to 3 groomers (test prices approved).",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "Veneta Shop Kit",
-    "type": "Service",
-    "lane": "Ideas",
-    "status": "Idea · picked Nov 16",
-    "line": "One-day setup of a shop's Google profile, Facebook page and photos.",
-    "next": "Not revisited since November.",
-    "updated": "2026-11-16"
-  },
-  {
-    "name": "Website add-on menu",
-    "type": "Service",
-    "lane": "Ideas",
-    "status": "Approved test offers",
-    "line": "Chat agent, social posts, site care and text-to-update add-ons for client sites.",
-    "next": "Test prices approved; not on the site yet.",
-    "updated": "2026-12-21"
-  },
-  {
-    "name": "“We Miss You” Mailers",
-    "type": "Service",
-    "lane": "Ideas",
-    "status": "Idea · not started",
-    "line": "Win-back postcards to lapsed customers ($79/mo floated).",
-    "next": "Warm-lead email drafted, not sent.",
-    "updated": "2026-12-21"
+    "lane": "built",
+    "stage": "Built",
+    "kind": "biz",
+    "tone": "live",
+    "status": "Active 6-bot trading crew (merged Dec 15) · Strike up $41.80 net over 13 closed trades as of Dec 24",
+    "line": "Six-bot Kalshi and long-term market research crew led by Macro, with Trader on live perps and Long Game on thesis sizing.",
+    "what": "Single six-bot trading and prediction crew merged Dec 15 (led by Dojo Markets · Macro). As of Dec 24 3:30 PM PT on Kalshi, Trader's Strike strategy is up $41.80 net over 13 closed trades ($50 full / $25 half risk per trade); strategy lab is down $5.40 over 9 trades. Long Game provides thesis sizing guidance (manual buys only).",
+    "next": "Log any manual Long Game buys and monitor Trader Strike risk limits.",
+    "updated": "2026-12-24",
+    "links": [],
+    "who": "Dojo Studios internal treasury",
+    "money": "Pilot"
   }
 ]
