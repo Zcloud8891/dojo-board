@@ -2472,12 +2472,12 @@
     "lane": "prototype",
     "stage": "Prototype",
     "kind": "game",
-    "tone": "build",
-    "status": "Pass 5 built · Playtest QA next (aimed at Steam)",
+    "tone": "wait",
+    "status": "Playtest QA AAA FAIL (pass 5, Dec 25) · back with Game Forge for fixes · Storefront cross-list prep done · $12.99 aimed at Steam · not listed until AAA PASS",
     "line": "Rhythm action game with Story mode, 1–4P Cypher mode, 7 tracks, and a 60.5s trailer, built for a Steam release.",
     "what": "Pass 5 complete: Story mode, 1–4P Cypher mode, 7 ElevenLabs + in-house Conductor tracks (-14 LUFS), 60.5s Steam trailer, and capsules. Exempt from minimal-token rule for maximum-effort Steam release.",
-    "next": "Complete independent AAA Playtest QA and hardware 60 fps verification before Steam fee approval.",
-    "updated": "2026-12-24",
+    "next": "Game Forge fixes from games/versebreaker/qa/QA-1.md, then Playtest QA again; listings stay unpublished until AAA PASS.",
+    "updated": "2026-12-25",
     "links": [],
     "who": "Steam rhythm-action players",
     "money": "No revenue"
@@ -2488,12 +2488,12 @@
     "lane": "built",
     "stage": "Built",
     "kind": "game",
-    "tone": "live",
-    "status": "Web build & 3.94 MB itch.io package ready ($4.99) · Playtest QA next",
+    "tone": "wait",
+    "status": "Playtest QA AAA FAIL (Dec 25) · back with Game Forge for fixes · itch.io $4.99 release on hold until AAA PASS · Storefront cross-list prep done ($4.99, $3.99 launch discount)",
     "line": "Hacking roguelike deckbuilder playable in browser with 3 acts, offline save, and Bella support link, priced at $4.99 one-time on itch.io.",
     "what": "HTML5/Canvas 2D hacking roguelike deckbuilder (3 acts, 118 ms load, 0 console errors in builder QA, offline save, Bella support link). 3.94 MB itch.io web zip and unlisted preview ready.",
-    "next": "Finish independent Playtest QA, then publish to itch.io at $4.99.",
-    "updated": "2026-12-24",
+    "next": "Game Forge fixes from games/deckbuilder/qa/QA-1.md, then Playtest QA again; do not list anywhere until AAA PASS.",
+    "updated": "2026-12-25",
     "links": [
       [
         "Preview",
@@ -2523,32 +2523,46 @@
     "name": "Clutterkeep",
     "type": "Game",
     "lane": "built",
-    "stage": "Built",
+    "stage": "Launched",
     "kind": "game",
-    "tone": "wait",
-    "status": "Local build verified (6/6 gate, 3/3 playtest) · Vercel upload paused at 15/60 assets ($3.99)",
+    "tone": "live",
+    "status": "Listed on itch.io at $3.99 · page status Released (published Dec 23)",
     "line": "Turn-based tabletop tactics game where everyday household clutter wakes up as units, priced at $3.99 one-time.",
     "what": "Tabletop tactics game (1P vs AI or 2P local pass-and-play) verified locally (6/6 gate PASS, 3/3 playtest PASS). Unlisted Vercel project created; 15/60 assets uploaded before timeout.",
-    "next": "Finish uploading remaining 45 assets to Vercel preview and prep itch.io $3.99 listing.",
-    "updated": "2026-12-24",
-    "links": [],
+    "next": "Cross-list prep for other stores; finish the incomplete Vercel preview if still wanted.",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "itch.io",
+        "https://dojostudios.itch.io/clutterkeep"
+      ]
+    ],
     "who": "Tactics and tabletop game players",
     "money": "No revenue"
   },
   {
     "name": "Vesper Glide",
     "type": "Game",
-    "lane": "prototype",
-    "stage": "Prototype",
+    "lane": "built",
+    "stage": "Launched",
     "kind": "game",
-    "tone": "unclear",
-    "status": "status unverified · workspace folder and shots present",
-    "line": "Dojo Studios game project with visual captures on file in /workspace/games/vesper-glide.",
-    "what": "Workspace folder /workspace/games/vesper-glide/ with shots/ present; current build and release status unverified.",
-    "next": "Audit playable build and confirm release target.",
-    "updated": "2026-12-24",
-    "links": [],
-    "who": "Dojo Studios game players",
+    "tone": "live",
+    "status": "Live on the Dojo Games hub (note: Upgrade in progress) · live web build is the older Orison Campaign · AAA pass 4 built locally Dec 23, builder says not full AAA · debug APK/AAB only, nothing submitted",
+    "line": "3D glide-action game: fly the Vesper Wing from dusk sea to aurora and face the THRUM SENTINEL boss.",
+    "what": "Browser and mobile (Capacitor) 3D glide-action game, G #3, built in /workspace/games/g3-tiny. Pass 4 (Dec 23) re-sculpted the boss, fixed desktop glider framing, cliffs and reticle, and added ElevenLabs music. Builder self-audit lists gaps: portrait framing, boss-arena water, real-GPU 60 fps unproven, store screenshots pre-pass 4.",
+    "next": "Close pass-4 gaps, deploy the upgraded build to the live web cabinet, Jeremy device test before any store submission.",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://tide-arc-nc08pd.vercel.app/"
+      ],
+      [
+        "Dojo Games hub",
+        "https://dojo-games.dojostudios.workers.dev/"
+      ]
+    ],
+    "who": "Arcade and flight-action players on browser and mobile",
     "money": "No revenue"
   },
   {
@@ -2795,5 +2809,21 @@
     "links": [],
     "who": "Dojo Studios internal treasury",
     "money": "Pilot"
+  },
+  {
+    "name": "MINDWELL",
+    "type": "Game",
+    "lane": "built",
+    "stage": "Built",
+    "kind": "game",
+    "tone": "build",
+    "status": "Art Pass 4 built Dec 23 · not deployed · handed to Playtest QA · $4.99 planned",
+    "line": "Whole-brain mind-dive 3D platformer where a faceless Mind Diver tames storms and rebuilds mindscapes, planned at $4.99.",
+    "what": "3D platformer (three.js) across 4 minds in /workspace/games/mindwell. Art Pass 4 fixed camera occlusion, the Storm Wraith read, pop-pill placement and hub arches. No independent AAA-GATE.md on file yet.",
+    "next": "Independent Playtest QA verdict (AAA-GATE.md).",
+    "updated": "2026-12-23",
+    "links": [],
+    "who": "3D platformer players",
+    "money": "No revenue"
   }
 ]
