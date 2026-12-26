@@ -2811,11 +2811,11 @@
     "stage": "Built",
     "kind": "biz",
     "tone": "live",
-    "status": "Active 6-bot trading crew (merged Dec 15) · Strike up $41.80 net over 13 closed trades as of Dec 24",
+    "status": "Active 6-bot trading crew (merged Dec 15) · Strike up $41.80 net over 13 closed trades as of Dec 24 · Dec 25: -$23.61 realized (1 stop-out)",
     "line": "Six-bot Kalshi and long-term market research crew led by Macro, with Trader on live perps and Long Game on thesis sizing.",
     "what": "Single six-bot trading and prediction crew merged Dec 15 (led by Dojo Markets · Macro). As of Dec 24 3:30 PM PT on Kalshi, Trader's Strike strategy is up $41.80 net over 13 closed trades ($50 full / $25 half risk per trade); strategy lab is down $5.40 over 9 trades. Long Game provides thesis sizing guidance (manual buys only).",
     "next": "Log any manual Long Game buys and monitor Trader Strike risk limits.",
-    "updated": "2026-12-24",
+    "updated": "2026-12-26",
     "links": [],
     "who": "Dojo Studios internal treasury",
     "money": "Pilot"
@@ -5138,6 +5138,22 @@
     "line": "Cozy production-chain game on your real hometown streets.",
     "next": "Second chain, tech tree; Jeremy approves name and pricing.",
     "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "TheoryCraft",
+    "what": "Done-for-you AI app factory: a customer describes a business idea and gets an app built with marketing and a revenue loop. Plan, project scaffold and draft client terms written Dec 25.",
+    "status": "Planning · plan, scaffold and draft terms written Dec 25 · nothing deployed",
+    "tone": "wait",
+    "updated": "2026-12-26",
+    "links": [],
+    "type": "Business",
+    "stage": "Idea",
+    "line": "Done-for-you AI app factory: from business idea to built app.",
+    "next": "Jeremy reviews the plan and draft terms.",
+    "who": "Small business owners with an app idea",
     "money": "No revenue"
   }
 ]
