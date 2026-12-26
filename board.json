@@ -4238,17 +4238,17 @@
     "lane": "prototype",
     "kind": "game",
     "name": "LANEFALL",
-    "what": "Working title for the tower-defense + card mashup Jeremy asked for Dec 25. Local site build present; no deploy found.",
-    "status": "Concept, pitch and local site build in games/lanefall (Dec 25) · working title · not deployed",
+    "what": "Synthetic Era lane tower-defense card game: a faceless void-hooded Keeper plays human cards (towers, lane spells, hooded units) to hold three lanes against bots marching on the Last Archive, with THE INDEXER boss and a weekly offline \"Beat the Bot Boss\" challenge.",
+    "status": "In development · internal slice, not yet through the AAA gate · not for sale",
     "tone": "build",
     "updated": "2026-12-25",
     "links": [],
     "type": "Game",
     "stage": "Prototype",
     "line": "Tower-defense and card mashup: play human cards to hold three lanes against bots erasing the Last Archive.",
-    "next": "Build and playtest.",
+    "next": "Finish the slice and pass the AAA gate.",
     "who": "Game players",
-    "money": "No revenue"
+    "money": "Target $4.99 one-time, no ads or IAP · no revenue yet"
   },
   {
     "lane": "prototype",
