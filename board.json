@@ -4667,18 +4667,18 @@
     "money": "No revenue"
   },
   {
-    "lane": "idea",
+    "lane": "prototype",
     "kind": "biz",
     "name": "Dojo Voice",
     "what": "Plan: public web build first, then a one-time purchase. Owner: App Forge.",
-    "status": "Queued behind Dojo Drops (requested by Jeremy Dec 25) · no project folder yet (status unverified)",
+    "status": "Paused by Jeremy Dec 25 (was queued behind Dojo Drops)",
     "tone": "unclear",
     "updated": "2026-12-25",
     "links": [],
     "type": "App",
-    "stage": "Idea",
+    "stage": "Paused",
     "line": "Conversational talking app with an original Dojo voice made with ElevenLabs Voice Design.",
-    "next": "Design voice + web build after Dojo Drops.",
+    "next": "Paused by Jeremy Dec 25; resume only if he says so.",
     "who": "App Forge",
     "money": "No revenue"
   },
