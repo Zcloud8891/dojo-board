@@ -2571,13 +2571,18 @@
     "lane": "built",
     "stage": "Built",
     "kind": "biz",
-    "tone": "unclear",
-    "status": "Pack staged in /workspace/games/_store/bot-guilds-pack · $1 itch.io target (status unverified)",
+    "tone": "live",
+    "status": "Live and public on itch.io at $1.00 · page status Released · Buy button waits on itch payment setup",
     "line": "Collectible portrait pack in the Bot Guilds visual style staged for $1 one-time sale on itch.io.",
-    "what": "Bot Guilds Portrait Pack staged under /workspace/games/_store/bot-guilds-pack for $1 one-time sale on itch.io; live storefront status unverified.",
-    "next": "Verify final itch.io listing status and publish.",
-    "updated": "2026-12-24",
-    "links": [],
+    "what": "Bot Guilds Portrait Pack, graphical assets with AI disclosure set. Live at https://dojostudios.itch.io/bot-guilds-portrait-pack (LAUNCH.md Dec 24; checked Dec 25).",
+    "next": "Jeremy: itch.io payment provider / payout setup so the Buy button appears.",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "itch.io",
+        "https://dojostudios.itch.io/bot-guilds-portrait-pack"
+      ]
+    ],
     "who": "itch.io creators and bot builders",
     "money": "No revenue"
   },
@@ -2604,12 +2609,17 @@
     "stage": "Built",
     "kind": "biz",
     "tone": "live",
-    "status": "Release APK and demo video built in /workspace/apps/dojo-browser",
+    "status": "v2.0.2 redesign built and tested Dec 25 (unit 4/4, UI 4/4) · published as GitHub release dojo-browser-v2 · v2.0.3 not found yet (status unverified)",
     "line": "Custom Android browser built by Dojo Studios with release APK and demo capture ready.",
-    "what": "Release APK (dojo_browser_release.apk) and demo capture (dojo_browser_demo.mp4) built in /workspace/apps/dojo-browser.",
-    "next": "Confirm distribution channel and Play Store submission plan.",
-    "updated": "2026-12-24",
-    "links": [],
+    "what": "Android browser (com.dojostudios.browser). v2.0.2 redesign: royal blue glass UI, shatter tab transitions, spring mini-bar; APK in apps/dojo-browser/v2. Sound set added Dec 25 in apps/dojo-browser/sfx.",
+    "next": "Dojo Browser v2.0.3, then Dojo Drops.",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Release",
+        "https://github.com/Zcloud8891/dojo-builds/releases/tag/dojo-browser-v2"
+      ]
+    ],
     "who": "Android users",
     "money": "No revenue"
   },
@@ -2824,6 +2834,2310 @@
     "updated": "2026-12-23",
     "links": [],
     "who": "3D platformer players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Whetlight",
+    "what": "A calm three-minute daily mind workout in big, clear type: quick sums, word recall, number memory, clock reading and more. A gentle sharpness score and a streak calendar to come back to.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/whetlight/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "A calm three-minute daily mind workout in big, clear type: quick sums, word recall, number memory, clock reading and more. A gentle sharpness score and a streak calendar to come back to.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Hourstring",
+    "what": "A dark-fantasy 3D adventure across seven lands of Ostvael, now with real-time light, shadows, weather and effects. Lock-on sword fights, two puzzle dungeons, and an Hourstring whose real-note songs bend day, night and time.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/hourstring/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "A dark-fantasy 3D adventure across seven lands of Ostvael, now with real-time light, shadows, weather and effects. Lock-on sword fights, two puzzle dungeons, and an Hourstring whose real-note songs bend day, night and time.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Elemental Evolves",
+    "what": "Five lands, one Well. March your army across a round battlefield, evolve through five forms, and be the last core standing.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/elemental-evolves/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Five lands, one Well. March your army across a round battlefield, evolve through five forms, and be the last core standing.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Inkmote: Reading Pet",
+    "what": "Snap the page you stopped on and your pixel pet saves your place, then grows from an inkdrop into a glowing Lumen as you read. Streaks, a shelf and a pet for every reader in the family. Inspired by cova (@covacut).",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://inkmote.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Snap the page you stopped on and your pixel pet saves your place, then grows from an inkdrop into a glowing Lumen as you read. Streaks, a shelf and a pet for every reader in the family. Inspired by cova (@covacut).",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Glow Letters",
+    "what": "Montessori sandpaper letters that light up. Trace with the S Pen, press harder for thicker ink, and hear each letter's word when it turns gold.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/glow-letters/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Montessori sandpaper letters that light up. Trace with the S Pen, press harder for thicker ink, and hear each letter's word when it turns gold.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Orison Vigil",
+    "what": "Copies hum toward the last lit spire. Match their wave, ring the bell, and hold the true signal.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://orison-e43j5b.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Copies hum toward the last lit spire. Match their wave, ring the bell, and hold the true signal.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Pip's Star Garden",
+    "what": "Pop the bubbles, catch the drifting stars, and watch a sleepy gray garden bloom back into color.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/pips-star-garden/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Pop the bubbles, catch the drifting stars, and watch a sleepy gray garden bloom back into color.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Glim's Signal Run",
+    "what": "Glim says a word. Spell it letter by letter, and each right answer opens a glowing gate in the night city.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://signal-tiles-q4v8nz.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Glim says a word. Spell it letter by letter, and each right answer opens a glowing gate in the night city.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Glyph Meadow",
+    "what": "A cloaked seeker, four glyphs, and a moonlit meadow of glitching copy-monoliths. Unmake them in as few casts as you can.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://meadow-szd08v.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "A cloaked seeker, four glyphs, and a moonlit meadow of glitching copy-monoliths. Unmake them in as few casts as you can.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Mossby's Rain Museum",
+    "what": "Push trees into bridges, hop across the rainy islands, and help Mossby fill a very small museum.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/mossbys-rain-museum/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Push trees into bridges, hop across the rainy islands, and help Mossby fill a very small museum.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Zoomy Cab Town",
+    "what": "Pick up friends, drive them home, beat the clock: one bouncy little cab in a bright toy town.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/zoomy-cab-town/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Pick up friends, drive them home, beat the clock: one bouncy little cab in a bright toy town.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Pocket Pals",
+    "what": "Hatch surprise eggs, then feed, play with and collect a pocketful of rare little pals.",
+    "status": "Live on GitHub Pages (listed on the Dojo Games hub) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://zcloud8891.github.io/f999bcd752d4296882800654ca7cf0/7b82ad37bbbab27cbd42c90a4a6eb17a/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Hatch surprise eggs, then feed, play with and collect a pocketful of rare little pals.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Snail Sprint",
+    "what": "Hold to rise, let go to drift: eight cozy garden paths of raindrops, shells and no failing.",
+    "status": "Live on the Dojo Games hub (checked Dec 25) · also listed on itch.io (Released)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/snail-sprint/"
+      ],
+      [
+        "itch.io",
+        "https://dojostudios.itch.io/snail-sprint"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Hold to rise, let go to drift: eight cozy garden paths of raindrops, shells and no failing.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Marble Drop",
+    "what": "Place ramps, springs and fans, drop the marble, land it in the cup. 26 levels in three worlds, real physics.",
+    "status": "Live on the Dojo Games hub (checked Dec 25) · also listed on itch.io (Released)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/marble-drop/"
+      ],
+      [
+        "itch.io",
+        "https://dojostudios.itch.io/marble-drop"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Place ramps, springs and fans, drop the marble, land it in the cup. 26 levels in three worlds, real physics.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Forge the Mark",
+    "what": "Trace each glowing sigil before its ink fades. Now with The Long Ink campaign: 10 realms, 1,200 marks, elite and boss sigils, a hooded Inkwarden mentor, plus Endless, Daily, Practice and a Codex. Calm mode for kids.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/forge-the-mark/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Trace each glowing sigil before its ink fades. Now with The Long Ink campaign: 10 realms, 1,200 marks, elite and boss sigils, a hooded Inkwarden mentor, plus Endless, Daily, Practice and a Codex. Calm mode for kids.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Copy or Original?",
+    "what": "Memorize the picture, then spot its exact twin. 12 galleries, gentle clocks, a snail mode for little ones.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/copy-or-original/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Memorize the picture, then spot its exact twin. 12 galleries, gentle clocks, a snail mode for little ones.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "The Ochre Road",
+    "what": "A short painted tale of a borrowed sword.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/ochre-road/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "A short painted tale of a borrowed sword.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Rain Runner",
+    "what": "Steer a paper boat across rainy rooftops. Eight levels, 24 stars.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/rain-runner/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Steer a paper boat across rainy rooftops. Eight levels, 24 stars.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Bell Tower",
+    "what": "Stack stones true through 12 towers, dawn to starry night, and ring the bell at the top.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/bell-tower/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Stack stones true through 12 towers, dawn to starry night, and ring the bell at the top.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Moss Maze",
+    "what": "Guide a firefly through twelve dark-grove mazes, find the glow seeds, read the map.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/moss-maze/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Guide a firefly through twelve dark-grove mazes, find the glow seeds, read the map.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Signal Fires",
+    "what": "Keep every beacon on the ridge burning through the night.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/signal-fires/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Keep every beacon on the ridge burning through the night.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Word Forge",
+    "what": "Type the falling ore and forge it into treasure. Lists from K-2 up.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/word-forge/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Type the falling ore and forge it into treasure. Lists from K-2 up.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Synthetic Era: Undercity",
+    "what": "Anything can be faked. Pick a class and trust nothing you haven't verified.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/undercity/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Anything can be faked. Pick a class and trust nothing you haven't verified.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Plinkwood",
+    "what": "A learning tree that talks, so even a three-year-old can climb it alone.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/plinkwood/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "A learning tree that talks, so even a three-year-old can climb it alone.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Kett: The Mirror Without a Face",
+    "what": "A puppet built from straw hunts the truth behind the toymaker's death. Chapter One.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/kett/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "A puppet built from straw hunts the truth behind the toymaker's death. Chapter One.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Dead Echoes (game)",
+    "what": "The city remembers its dead. Carry your lantern and collect the Files.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/dead-echoes/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "The city remembers its dead. Carry your lantern and collect the Files.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Pennyburrow",
+    "what": "A family money game: sort real coins into Spend, Save and Give jars and watch your own little town grow from good habits.",
+    "status": "Live on the Dojo Games hub (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dojo-games.dojostudios.workers.dev/games/pennyburrow/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "A family money game: sort real coins into Spend, Save and Give jars and watch your own little town grow from good habits.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "VERITY RUSH",
+    "what": "Blast the fakes. Seal it or it reboots.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://lumen-docket-r7k2qm.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Blast the fakes. Seal it or it reboots.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "LANTERN ROW",
+    "what": "Raise your lantern. Verify the night market.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://wick-tally-pvnj4s.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Raise your lantern. Verify the night market.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "FALSE HALO",
+    "what": "The track lies. Stamp the true line.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://gilt-orrey-n4k8px.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "The track lies. Stamp the true line.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "GILT SWITCH",
+    "what": "The tiles lie. Stamp the true line.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://veil-siding-k3n8wx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "The tiles lie. Stamp the true line.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "HUSH BATTERY",
+    "what": "Keep the still lamp burning.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://oriel-silt-k2n8wx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Keep the still lamp burning.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "SIGIL COURT",
+    "what": "Bind a pact. Ring the court.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://dial-copse-k7n3wx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Bind a pact. Ring the court.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Little Band",
+    "what": "Touch-only music toy for young children. Live at https://peach-nook-r5t2wx.vercel.app/ and on cabinet-lb7tqx.",
+    "status": "Live on the cabinet arcade (checked Dec 25) · also live at its own link",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://peach-nook-r5t2wx.vercel.app/"
+      ],
+      [
+        "Own link",
+        "https://peach-nook-r5t2wx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Touch-only music toy: one screen, huge pads, no score, no reading required.",
+    "next": "Keep current.",
+    "who": "Young children and families",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "LOOM WAKE",
+    "what": "Call a rite. The last one still weaves.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://spool-fen-k8n2wx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Call a rite. The last one still weaves.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "WET GUTTER",
+    "what": "The right stick is the brush.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://quire-silt-k5n8wx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "The right stick is the brush.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "ERRATA",
+    "what": "Strike the claim you missed.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://quoin-mere-r6m2vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Strike the claim you missed.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "CALYX",
+    "what": "Strike on the beat. Drive the haze back.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://frond-hatch-m7q4vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Strike on the beat. Drive the haze back.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "MERIDIAN SEVEN",
+    "what": "Timed hits. Seven pins. Reclaim the dial.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://plumb-ledger-m7k4rx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Timed hits. Seven pins. Reclaim the dial.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "SLATE LOCK",
+    "what": "Fit the slate. Ignite the streak.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://slate-kiln-v4p8nx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Fit the slate. Ignite the streak.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "CREST SHIFT",
+    "what": "Swap the crests. Shatter every brass plate.",
+    "status": "Listed on the cabinet arcade (cabinet-lb7tqx) · live page loads but its title reads \"BASTION RING\" (status unverified which build is served)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://crest-loom-k7m3vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Swap the crests. Shatter every brass plate.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "BASTION RING",
+    "what": "Guard the hearth. Draft upgrades every wave.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://bastion-weir-r9t4kx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Guard the hearth. Draft upgrades every wave.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "FOCAL SNAP",
+    "what": "Snap the cross. Slam four arms inward.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://focal-weft-m8q3vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Snap the cross. Slam four arms inward.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "AGENT KICK",
+    "what": "Two buttons. One hit. Divekick pure.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://cinder-heel-k4v9px.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Two buttons. One hit. Divekick pure.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "DEAD CENTER",
+    "what": "Aim by moving. Dodge your own return. Bank kills +25.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://boreal-prism-n6r4vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Aim by moving. Dodge your own return. Bank kills +25.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "BEHEMOTH ENGINEERING",
+    "what": "Cross 6,150 km of ocean. Feel planetary scale.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://pelagic-span-n6w4kx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Cross 6,150 km of ocean. Feel planetary scale.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "NEON CIRCUIT",
+    "what": "90s cel cyber-racing. Fire System Link.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://cobalt-apex-w7r4nx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "90s cel cyber-racing. Fire System Link.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "BATTLE WELL",
+    "what": "Bank the bumper. Steal the spin.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://kettle-rim-v7q3nx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Bank the bumper. Steal the spin.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "LEYLINE ARENA",
+    "what": "Draft three champions. Ignite the leyline.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://amber-weir-n6k4vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Draft three champions. Ignite the leyline.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "SPROUT STACK",
+    "what": "Drop mossy slabs, chain perfects, stack the sky.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://sprout-cairn-q6n3vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Drop mossy slabs, chain perfects, stack the sky.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "The Secret of the Sunken Compass",
+    "what": "48-page branching paperback. 10 endings beneath Saltglass Cove.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://saltglass-folio-k8m3vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "48-page branching paperback. 10 endings beneath Saltglass Cove.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "RICOCHET YARD",
+    "what": "Bank your shots. First to five.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://cobalt-yard-p8v3qx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Bank your shots. First to five.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "UPTURN",
+    "what": "One button. Flip gravity. Build the trail combo.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://lumen-drift-q7v3nx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "One button. Flip gravity. Build the trail combo.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "STRATA LIFT",
+    "what": "Climb the rising shaft. Lift, drop & hurl strata into chain cascades.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://cairn-shaft-m8p3vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Climb the rising shaft. Lift, drop & hurl strata into chain cascades.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "PUFFLING STUDIO",
+    "what": "Draw a friend. Puff it into 3D. Play in the meadow.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://clover-plush-v7m4qx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Draw a friend. Puff it into 3D. Play in the meadow.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Color Tablets",
+    "what": "Match true colors, feed robots, and grade seven shades.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://prism-tray-m8k4vz.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Match true colors, feed robots, and grade seven shades.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "ABC Monsters",
+    "what": "Feed glowing letter monsters and blend words.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://prism-chime-k7w4qx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Feed glowing letter monsters and blend words.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "BURROW DASH",
+    "what": "Spin, stomp and stampede through the orchard to beat the Baron.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://burrow-dash-q7m2kx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Spin, stomp and stampede through the orchard to beat the Baron.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "CHRONO VEIL",
+    "what": "Four hooded wardens brawl five fracturing eras. Hurl foes into the glass.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://veil-rift-k9m4vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Four hooded wardens brawl five fracturing eras. Hurl foes into the glass.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "KEELBREAKER",
+    "what": "Build your sky-pirate airship. Rule the High-Drift.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://gale-spar-r9k4vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "Build your sky-pirate airship. Rule the High-Drift.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "COIL CIRCUIT",
+    "what": "3-tier drift-boost chains, Coil Phase Ghost Shortcuts, Kart/Hover/Aero.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://prism-slip-k7v4mw.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "3-tier drift-boost chains, Coil Phase Ghost Shortcuts, Kart/Hover/Aero.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "LANTERN RALLY",
+    "what": "2 diorama boards, 4 masked sprites & 15 lazy-loaded party minigames.",
+    "status": "Live on the cabinet arcade (cabinet-lb7tqx) (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://prism-harbor-k4n8vx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "2 diorama boards, 4 masked sprites & 15 lazy-loaded party minigames.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Little Measure",
+    "what": "A touch-only grow, stretch and pour toy: one screen, huge pads, no score, no reading required.",
+    "status": "Live on its own Vercel link (checked Dec 25)",
+    "tone": "live",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://willow-sill-p4t7wx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Launched",
+    "line": "A touch-only grow, stretch and pour toy: one screen, huge pads, no score, no reading required.",
+    "next": "Keep current; cross-list or polish as decided.",
+    "who": "Browser game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "CALYX Online (Charter One)",
+    "what": "Forked from CALYX; host-authoritative co-op; Capacitor app and debug APK built Dec 16, not deployed.",
+    "status": "Room-code co-op version of CALYX live (unlisted) · commercial pass C1-C4 done Dec 16 with debug APK, not deployed",
+    "tone": "wait",
+    "updated": "2026-12-17",
+    "links": [
+      [
+        "Play",
+        "https://moss-ledger-k4t9wx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Free, unlisted room-code co-op CALYX for up to four players.",
+    "next": "Jeremy device test before any store step.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "SHARDTIDE",
+    "what": "Survivors-style roguelite preview deployed at cobalt-tide.",
+    "status": "Internal preview live (checked Dec 25) · AAA art pass pending",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Preview",
+        "https://cobalt-tide-m8x4kv.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Synthetic Era survivors-style roguelite with evolving weapons and hooded Wardens.",
+    "next": "AAA art pass.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "HOLLOW BREAK",
+    "what": "Platform fighter preview deployed at prism-brawl.",
+    "status": "Internal preview live (checked Dec 25)",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [
+      [
+        "Preview",
+        "https://prism-brawl-k7v4nx.vercel.app/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Built",
+    "line": "2-4 player cel-shaded 3D platform fighter with ring-out knockback.",
+    "next": "Art pass / review.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "LANEFALL",
+    "what": "Working title for the tower-defense + card mashup Jeremy asked for Dec 25. Local site build present; no deploy found.",
+    "status": "Concept, pitch and local site build in games/lanefall (Dec 25) · working title · not deployed",
+    "tone": "build",
+    "updated": "2026-12-25",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Tower-defense and card mashup: play human cards to hold three lanes against bots erasing the Last Archive.",
+    "next": "Build and playtest.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "TAPEWILD",
+    "what": "Two Tapers record Wilds onto blank cassettes and dub them into Duet forms.",
+    "status": "Gameplay core built Dec 23 · gate 6/6 PASS · internal only, no deploy",
+    "tone": "build",
+    "updated": "2026-12-23",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Co-op elemental creature collector in cassette-futurist Hiss Valley.",
+    "next": "Art pass and review.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "HOUSEBOUND",
+    "what": "Seals, coffers and tactile task puzzles placed around the real house.",
+    "status": "Design approved Dec 21 · Phase 1 box prototype built Dec 21",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "AR escape room generated from a scan of your own home.",
+    "next": "Continue build after Clutterkeep.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "WIRE ROOM",
+    "what": "One phone holds the Pulse Charge, others hold split Folio pages.",
+    "status": "Prototype built Dec 21-22 (balance checkpoints in WORKLOG)",
+    "tone": "build",
+    "updated": "2026-12-22",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Asymmetric co-op puzzle for 2-6 phones: settle the sealed Pulse Charge before it overloads.",
+    "next": "Finish balance and review.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "VOIDBORE",
+    "what": "Chamber order in an open-cylinder arcane revolver decides the shot.",
+    "status": "Phase 1 gameplay core done Dec 21 (gate PASS) · art pass queued",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "First-person elemental revolver arena dueler, 1v1 / 2v2 / solo vs bots.",
+    "next": "Art pass after Clutterkeep art pass.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "VEILBREAK",
+    "what": "Metroidvania gameplay core in games/metroidvania.",
+    "status": "Gameplay core + art brief complete Dec 21 (internal preview) · AAA art pass next",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Synthetic Era 2D interconnected action-exploration metroidvania.",
+    "next": "AAA art pass.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "VEILCASTER",
+    "what": "Twin-stick spell game in games/spell-twinstick.",
+    "status": "Gameplay core built and playtested Dec 21 (internal preview) · AAA art pass next",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Dual-wield two spell schools to chain elemental fusions through bullet-hell waves.",
+    "next": "AAA art pass.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "QUAY MEND",
+    "what": "Merge harbor gameplay core in games/merge-harbor.",
+    "status": "Gameplay core + art brief (internal preview, placeholder art) Dec 21",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Merge game: restore Cloudspire Quay as the hooded Harbor Keeper.",
+    "next": "AAA art and audio pass, then mobile wrap.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "THE SECOND LEDGER",
+    "what": "Tactics gameplay core in games/tactics.",
+    "status": "Story bible and gameplay core built Dec 21 · AAA art pass next",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Synthetic Era tactics game with telegraphed puzzle-grid combat, 3 chapters.",
+    "next": "AAA art pass.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "THE WARDEN",
+    "what": "AI dungeon-master style defense game in games/ai-dungeon-master.",
+    "status": "Design and Warden/hero lines written Dec 21 · planned $9.99 one-time on itch.io",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "You are the Warden of a Synthetic Era archive-vault, defending against invading AI hero parties.",
+    "next": "Build.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "VOID LEDGER",
+    "what": "Co-op horror in games/coop-horror.",
+    "status": "Gameplay core complete and playtested (games/coop-horror)",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "1-4 player co-op horror escape / salvage quota survival, planned $7.99.",
+    "next": "Review co-op networking and art.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "COLD SPOOL",
+    "what": "Terminal mystery in games/dead-sysadmin.",
+    "status": "Internal noindex preview, not ship-ready",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Synthetic Era terminal narrative puzzle / investigative deduction, planned $6.99 on itch.io.",
+    "next": "Finish build.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "NULL SENTINEL",
+    "what": "Drone arena in games/drone-arena.",
+    "status": "Gameplay core complete, internal preview only · AAA art and audio pass pending",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Twin-stick wave-arena battler piloting drone NULL-01, planned $4.99.",
+    "next": "AAA art and audio pass.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "VEIL & SIGNAL",
+    "what": "Poker roguelite in games/poker-roguelite.",
+    "status": "v0.9 gameplay core preview",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Poker-hand scoring roguelite in a Synthetic Era card den.",
+    "next": "Art pass.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "PULSE BREACH",
+    "what": "Rhythm hacker in games/rhythm-hacker.",
+    "status": "Gameplay core complete, internal preview · AAA art pass queued",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Rhythm-action hacking / arcade breach.",
+    "next": "AAA art pass.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "LAST TRUE FACE",
+    "what": "Eight sworn paths of the Lantern Dojo fight to prove which is real.",
+    "status": "Working title · release build present in games/last-true-face · itch page drafted (status unverified)",
+    "tone": "build",
+    "updated": "2026-12-17",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Dark-fantasy 2D fighter set in the Synthetic Era Undercity.",
+    "next": "Name check, then review.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "OUTWEIGH",
+    "what": "Local-only prototype in games/outweigh.",
+    "status": "Local prototype, polish passes Nov 29 · never deployed",
+    "tone": "build",
+    "updated": "2026-12-17",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Synthetic Era auto-battler: grade copies on two print-beds and win by outweighing the other print.",
+    "next": "Decide whether to continue.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Fernwood Holdout",
+    "what": "Working title; daily leaderboard backend not built, nothing published.",
+    "status": "Design and local build present in games/oneup (status unverified)",
+    "tone": "build",
+    "updated": "2026-12-17",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Defend a homestead garden from swarms of garden pests with animal pals.",
+    "next": "Review.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "DOJO GAME NIGHT",
+    "what": "Synthetic Era Verification Hall trivia in games/dojo-game-night.",
+    "status": "Docs-first design · 1000 seeded trivia nights generated Dec 21 · not deployed",
+    "tone": "build",
+    "updated": "2026-12-22",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Bar and brewery trivia night: venue TV host screen, teams answer on their phones.",
+    "next": "Hosting decision when ship-ready.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "game",
+    "name": "PHONE-LINK",
+    "what": "Engine design in games/phone-link.",
+    "status": "Design v1 only · no code beyond a planned Phase 1 spike",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Idea",
+    "line": "Shared local multi-phone engine: 2-6 phones in one room become one game via QR or room code.",
+    "next": "Phase 1 spike.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "LANTERN NOOK",
+    "what": "Kids bundle in games/kids-bundle.",
+    "status": "Gameplay core built · internal preview deploy paused awaiting approval",
+    "tone": "build",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Kids learning bundle: five Montessori and creative play islands, offline, one-time purchase.",
+    "next": "Approve preview deploy / art pass.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "game",
+    "name": "Lodger",
+    "what": "Manuscript species draft in games/lodger.",
+    "status": "Species draft only (SPECIES.md, Dec 21) · nothing built",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "Game",
+    "stage": "Idea",
+    "line": "Creature-collecting concept with 20 proposed lodger species.",
+    "next": "Game Forge build decision.",
+    "who": "Game players",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Ember",
+    "what": "Approved Nov 6; built in games/ember.",
+    "status": "Playtest verdict HOLD for fixes (journal draft loss, archives, import validation, export defects)",
+    "tone": "build",
+    "updated": "2026-12-17",
+    "links": [],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Daily habit flame: three real acts a day feed a pixel flame; evening Campfire saves memories.",
+    "next": "Fix playtest defects.",
+    "who": "People building daily habits",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "game",
+    "name": "Cyan Click (Oryn)",
+    "what": "Babylon.js web game made with Oryn as a setup test by Oryn Wright.",
+    "status": "Oryn setup test build (Dec 23) · web build and exports in games/oryn/cyan-click · not published, no monetization",
+    "tone": "wait",
+    "updated": "2026-12-23",
+    "links": [],
+    "type": "Game",
+    "stage": "Built",
+    "line": "Tiny Oryn studio test game: click or Space to add 1 point.",
+    "next": "None planned; setup test only.",
+    "who": "Internal test",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Northlight",
+    "what": "Cross-platform Expo app com.dojostudios.northlight; launch brief in apps/northlight. Folder holds only the launch prompt so far.",
+    "status": "Building Dec 25 (cloud agent launched) · planned $9.99 one-time · nothing submitted",
+    "tone": "build",
+    "updated": "2026-12-25",
+    "links": [],
+    "type": "App",
+    "stage": "Prototype",
+    "line": "Vision board app: living boards, Board Movie with original music, goals and daily reminders.",
+    "next": "Finish build, Maestro tests and EAS iOS.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Cassette Sleep App",
+    "what": "Named only in team status logs; no folder or brief found.",
+    "status": "Queued behind Northlight (App Forge status, Dec 25) · no project folder yet (status unverified)",
+    "tone": "unclear",
+    "updated": "2026-12-25",
+    "links": [],
+    "type": "App",
+    "stage": "Idea",
+    "line": "Cassette-themed sleep app, queued in the App Forge line.",
+    "next": "Build after Northlight.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Dojo Drops",
+    "what": "Queued; GitHub Pages feed hosting question raised with Jeremy via Overlord.",
+    "status": "Queued after Dojo Browser v2.0.3 (App Forge status, Dec 25) · no project folder yet (status unverified)",
+    "tone": "unclear",
+    "updated": "2026-12-25",
+    "links": [],
+    "type": "App",
+    "stage": "Idea",
+    "line": "Tones, icons and wallpapers app.",
+    "next": "Launch build when Dojo Browser v2.0.3 lands.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Dojo Voice",
+    "what": "Plan: public web build first, then a one-time purchase. Owner: App Forge.",
+    "status": "Queued behind Dojo Drops (requested by Jeremy Dec 25) · no project folder yet (status unverified)",
+    "tone": "unclear",
+    "updated": "2026-12-25",
+    "links": [],
+    "type": "App",
+    "stage": "Idea",
+    "line": "Conversational talking app with an original Dojo voice made with ElevenLabs Voice Design.",
+    "next": "Design voice + web build after Dojo Drops.",
+    "who": "App Forge",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Origin",
+    "what": "apps/origin plan; store-prep build on cursor/origin-app-e678.",
+    "status": "Store-prep build done Dec 21 (272 cited ideas, citations verified) · waits on accounts and go-live",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "Idea genealogy app: paste a quote and see its family tree from a curated, cited dataset.",
+    "next": "Jeremy: accounts, policy URL, billing yes, go.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Provenance",
+    "what": "apps/provenance plan; ship-ready at 624f645.",
+    "status": "Ship-ready Dec 23 · waits on accounts and go-live",
+    "tone": "wait",
+    "updated": "2026-12-23",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "Origin for things: the invention family tree of everyday objects, with on-device recognition.",
+    "next": "Jeremy: accounts, go-live.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Sealed",
+    "what": "apps/sealed plan; store-prep build on cursor/sealed-vault-2b9f.",
+    "status": "Store-prep build done Dec 21 · waits on hosting, accounts and go",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "Legacy vault for parents, with Birthday Interview mode.",
+    "next": "Jeremy: Cloudflare, domain, accounts, go.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Decision Mirror",
+    "what": "Absorbs Evening Ledger. apps/decision-mirror plan.",
+    "status": "Store-prep build done Dec 21 · waits on accounts and go",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "Private second-opinion app: talk or type a decision and see it reflected against your values and past decisions.",
+    "next": "Jeremy: accounts, billing yes, hosted pages.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Memoir",
+    "what": "Plug-in trio app, apps/plugin-trio plan.",
+    "status": "Built Dec 21 (50 tests) · waits on accounts and go",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "Turn imported chats or pasted text into a memoir; planned $9.99 once.",
+    "next": "Jeremy: accounts, billing yes, hosted pages.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "True Fit",
+    "what": "Plug-in trio app, apps/plugin-trio plan.",
+    "status": "Ship-ready Dec 21 · waits on accounts and go",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "Maps your history, with consent, into strengths, interests and problem-solving style; planned $7.99 once.",
+    "next": "Jeremy: accounts, billing yes, hosted pages.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Guild Quests",
+    "what": "Encrypted sync relay approved on Cloudflare free tier (apps/relay-deploy).",
+    "status": "Ship-ready Dec 23 · waits on hosted privacy page, accounts, go-live",
+    "tone": "wait",
+    "updated": "2026-12-23",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "Real-world chore quests for Guildhall: camera-verified chores on a quest board.",
+    "next": "Hosted privacy page, accounts, go-live.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Home Library",
+    "what": "Release APK/AAB in apps/release.",
+    "status": "Ship-ready Dec 23 · waits on privacy URL, accounts, go-live",
+    "tone": "wait",
+    "updated": "2026-12-23",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "Kids scan real book barcodes, shelve them and run a home library with badges.",
+    "next": "Privacy URL, accounts, go-live.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Adventure Passport",
+    "what": "Release APK/AAB in apps/release.",
+    "status": "Ship-ready Dec 23 · waits on privacy URL, accounts, go-live",
+    "tone": "wait",
+    "updated": "2026-12-23",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "Family outings get stamped on arrival into a passport book.",
+    "next": "Privacy URL, accounts, go-live.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Yardview",
+    "what": "WebXR on Android, Quick Look on iOS.",
+    "status": "v1 built Dec 21 · waits on hosting, domain and price sheet",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "B2B AR quote tool for fence, deck and landscaping contractors.",
+    "next": "Jeremy: hosting, domain, price sheet.",
+    "who": "Local contractors",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Staged",
+    "what": "Working name Staged Live.",
+    "status": "v1 built Dec 21 · waits on name, hosting and deploy yes",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "B2B AR staging for real estate agents: buyers see an empty room furnished on their phone.",
+    "next": "Storefront name and per-listing fee; hosting yes.",
+    "who": "Real estate agents",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Pickup Line",
+    "what": "Parent phone pings arrival ETA; staff see an ordered list.",
+    "status": "v1 built Dec 21 · needs domain/HTTPS and relay host",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "B2B pickup ETA list for small home daycares and preschools.",
+    "next": "Jeremy: domain/HTTPS, relay host.",
+    "who": "Daycares and preschools",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Routewise",
+    "what": "Homeowners post small jobs; nearby techs claim them.",
+    "status": "v1 built Dec 21 (33 tests) · waits on hosting, domain, accounts",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "B2B job board and scheduling for solo handyman and repair operators.",
+    "next": "Jeremy: hosting, domain, accounts.",
+    "who": "Solo handyman operators",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Feeder",
+    "what": "apps/_briefs feeder brief; ship-ready on cursor/feeder-store-prep-c934.",
+    "status": "Ship-ready Dec 21 · waits on accounts and go",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "Turns an old spare phone into a smart bird-feeder camera.",
+    "next": "Jeremy: accounts, billing yes, hosted pages.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Margins",
+    "what": "Revisit option: tap-to-turn without camera matching.",
+    "status": "PARKED Dec 23: camera page recognition failed on real photos",
+    "tone": "unclear",
+    "updated": "2026-12-23",
+    "links": [],
+    "type": "App",
+    "stage": "Paused",
+    "line": "Parent-recorded read-aloud that plays back as the child turns the physical book pages.",
+    "next": "Decide revisit.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Cloudcatcher",
+    "what": "apps/_briefs cloudcatcher brief.",
+    "status": "PARKED Dec 23 after 3 rounds (false finds above target)",
+    "tone": "unclear",
+    "updated": "2026-12-23",
+    "links": [],
+    "type": "App",
+    "stage": "Paused",
+    "line": "Find creature shapes in real clouds and animate them.",
+    "next": "Revisit decision.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "Shadowplay",
+    "what": "apps/_briefs shadowplay brief.",
+    "status": "PARKED Dec 23: real hand shadow recognition failed after 3 rounds",
+    "tone": "unclear",
+    "updated": "2026-12-23",
+    "links": [],
+    "type": "App",
+    "stage": "Paused",
+    "line": "Bring hand shadows on a wall to life on screen.",
+    "next": "Revisit decision.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Little Chef",
+    "what": "Phone walks a kid through a real recipe step by step with voice, pictures and timers. Approved family-lane app.",
+    "status": "Approved Dec 21 · queued in the family lane (apps/STATUS.md) · no build found (status unverified)",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Idea",
+    "line": "Phone walks a kid through a real recipe step by step with voice, pictures and timers.",
+    "next": "Build when its queue slot opens.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Story Builder",
+    "what": "Kids act out a story with real toys while the phone films; turned into a little movie. Approved family-lane app.",
+    "status": "Approved Dec 21 · queued in the family lane (apps/STATUS.md) · no build found (status unverified)",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Idea",
+    "line": "Kids act out a story with real toys while the phone films; turned into a little movie.",
+    "next": "Build when its queue slot opens.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Treasure Trail",
+    "what": "Parent hides AR clues around the house; kids hunt them with riddles. Approved family-lane app.",
+    "status": "Approved Dec 21 · queued in the family lane (apps/STATUS.md) · no build found (status unverified)",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Idea",
+    "line": "Parent hides AR clues around the house; kids hunt them with riddles.",
+    "next": "Build when its queue slot opens.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Fix-It Apprentice",
+    "what": "Real tool skills done with a parent, with skill badges. Approved family-lane app.",
+    "status": "Approved Dec 21 · queued in the family lane (apps/STATUS.md) · no build found (status unverified)",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Idea",
+    "line": "Real tool skills done with a parent, with skill badges.",
+    "next": "Build when its queue slot opens.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Garden Quest",
+    "what": "Kids plan, plant and track a real garden bed with camera growth checks. Approved family-lane app.",
+    "status": "Approved Dec 21 · queued in the family lane (apps/STATUS.md) · no build found (status unverified)",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Idea",
+    "line": "Kids plan, plant and track a real garden bed with camera growth checks.",
+    "next": "Build when its queue slot opens.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Build Night",
+    "what": "Cardboard engineering challenges checked by the phone camera. Approved family-lane app.",
+    "status": "Approved Dec 21 · queued in the family lane (apps/STATUS.md) · no build found (status unverified)",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Idea",
+    "line": "Cardboard engineering challenges checked by the phone camera.",
+    "next": "Build when its queue slot opens.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "idea",
+    "kind": "biz",
+    "name": "Fridge Gallery",
+    "what": "AR museum of kids' drawings in your living room. Approved family-lane app.",
+    "status": "Approved Dec 21 · queued in the family lane (apps/STATUS.md) · no build found (status unverified)",
+    "tone": "unclear",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Idea",
+    "line": "AR museum of kids' drawings in your living room.",
+    "next": "Build when its queue slot opens.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Homeschool Records",
+    "what": "App Forge app A, com.dojostudios.homeschoolrecords.",
+    "status": "Competitor build done Dec 14 (62-63 tests) · lifetime unlock pricing · waits on store accounts",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "Homeschool records app for families.",
+    "next": "Jeremy: Apple/Google accounts, agreements.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "built",
+    "kind": "biz",
+    "name": "Synthetic Era (app)",
+    "what": "App Forge app D, com.dojostudios.syntheticera.",
+    "status": "Competitor build and polish done Dec 14 (episodes app) · Eps 2-3 content pending (status unverified since)",
+    "tone": "wait",
+    "updated": "2026-12-21",
+    "links": [],
+    "type": "App",
+    "stage": "Built",
+    "line": "The Synthetic Era story app: page-turn reveal, every choice matters.",
+    "next": "Decide who writes Eps 2-3.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "biz",
+    "name": "RPG BuJo (working name)",
+    "what": "Mobile PWA, three.js, local-first. Listed on the live Battle Map board Dec 25.",
+    "status": "Prototype live (unlisted) · onboarding quiz + daily log + week map",
+    "tone": "build",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Try it",
+        "https://rpg-bujo.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "App",
+    "stage": "Prototype",
+    "line": "Bullet journal where every entry builds your toy island town; habits are quests with a gull guide.",
+    "next": "Alpha, then store build; Jeremy picks name and pricing.",
+    "who": "App users",
+    "money": "No revenue"
+  },
+  {
+    "lane": "prototype",
+    "kind": "game",
+    "name": "Wendmill",
+    "what": "Listed on the live Battle Map board Dec 25.",
+    "status": "Vertical slice live (unlisted) · 1 chain, 4 buildings, routes on real streets",
+    "tone": "build",
+    "updated": "2026-12-25",
+    "links": [
+      [
+        "Play",
+        "https://wendmill.dojostudios.workers.dev/"
+      ]
+    ],
+    "type": "Game",
+    "stage": "Prototype",
+    "line": "Cozy production-chain game on your real hometown streets.",
+    "next": "Second chain, tech tree; Jeremy approves name and pricing.",
+    "who": "App users",
     "money": "No revenue"
   }
 ]
